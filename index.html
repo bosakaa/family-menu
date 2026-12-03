@@ -3,14 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Меню на тиждень · 19–24 Травня</title>
+<title>Меню на тиждень · 7–13 Грудня</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root {
---cream:#FAF6F0; --warm:#F5EDE0; --brown:#6B4C35; --orange:#D4622A;
---green:#4A7C59; --text:#2C1F14; --muted:#8C7B6E;
---card:#FFFFFF; --border:#E8DDD3; --highlight:#FFF3E8;
-}
+:root{--cream:#FAF6F0;--warm:#F5EDE0;--brown:#6B4C35;--orange:#D4622A;--green:#4A7C59;--text:#2C1F14;--muted:#8C7B6E;--card:#FFFFFF;--border:#E8DDD3;--highlight:#FFF3E8;}
 *{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:'Source Sans 3',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;}
 header{background:var(--brown);padding:24px 24px 18px;text-align:center;position:relative;overflow:hidden;}
@@ -93,10 +89,8 @@ header p{color:rgba(250,246,240,.7);font-size:12px;margin-top:5px;position:relat
 .step-num{min-width:22px;height:22px;background:var(--orange);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;}
 .tip-box{background:#EFF8F3;border-left:3px solid var(--green);padding:9px 13px;border-radius:0 8px 8px 0;font-size:12px;color:#2A5A3A;margin-top:14px;}
 .badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:10px;font-weight:700;margin-right:3px;}
-.badge-oven{background:#FFE8D6;color:#C4561A;}.badge-air{background:#D6ECFF;color:#1A6FAA;}
-.badge-grill{background:#FFE8F0;color:#AA1A4F;}.badge-stove{background:#E8FFD6;color:#2A7A1A;}
-.overnight-badge{display:inline-block;background:rgba(107,76,53,.12);color:var(--brown);font-size:10px;font-weight:700;padding:2px 9px;border-radius:20px;border:1px dashed var(--brown);}
-
+.badge-oven{background:#FFE8D6;color:#C4561A;}.badge-stove{background:#E8FFD6;color:#2A7A1A;}
+.badge-micro{background:#EDE3FF;color:#5B3BA8;}.badge-none{background:#EEEEEE;color:#666;}
 @media print{
 @page{size:A4 landscape;margin:10mm;}
 body>*:not(#print-view){display:none!important;}
@@ -105,7 +99,7 @@ body>*:not(#print-view){display:none!important;}
 .pv-header{text-align:center;margin-bottom:4mm;border-bottom:2pt solid #6B4C35;padding-bottom:2mm;}
 .pv-header h1{font-family:Georgia,serif;font-size:16pt;color:#6B4C35;}
 .pv-header p{font-size:8pt;color:#8C7B6E;margin-top:1mm;}
-.pv-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:3mm;margin-bottom:3mm;}
+.pv-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3mm;margin-bottom:3mm;}
 .pv-day{border:.5pt solid #D4C4B8;border-radius:2mm;overflow:hidden;}
 .pv-day-header{background:#6B4C35;color:white;text-align:center;padding:1.8mm 1mm;font-weight:700;font-size:9pt;}
 .pv-day-body{padding:2mm;}
@@ -114,51 +108,70 @@ body>*:not(#print-view){display:none!important;}
 .pv-meal-name{font-size:8pt;font-weight:600;line-height:1.3;color:#2C1F14;}
 .pv-meal-sub{font-size:7pt;color:#8C7B6E;line-height:1.3;}
 .pv-sep{border:none;border-top:.5pt solid #E8DDD3;margin:1.5mm 0;}
-.pv-footer{display:none;}
+.pv-foot{font-size:7.5pt;color:#6B4C35;text-align:center;}
 }
 </style>
 </head>
 <body>
 
-<!-- PRINT VIEW A4 LANDSCAPE -->
+<!-- PRINT VIEW -->
 <div id="print-view" style="display:none">
 <div class="pv-header">
-<h1>🍽️ Сімейне меню · 19–24 Травня 2026</h1>
-<p>2 дорослих + малюк 2 роки · Макс 10 хв активної участі · Вт/Чт сніданок — overnight oats (готувати з вечора!)</p>
+<h1>🍽️ Сімейне меню · 7–13 Грудня 2026 · St Albans</h1>
+<p>2 дорослих + донька 2.5 роки · Макс 10 хв активної участі · Плита · Духовка · Мікрохвильовка</p>
 </div>
 <div class="pv-grid">
-<div class="pv-day"><div class="pv-day-header">Вівторок 19</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Overnight oats з бананом і горіхами</div><div class="pv-meal-sub">З вечора · 0 хв вранці</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Тилапія в аерогрилі з часником + кус-кус</div><div class="pv-meal-sub">Аерогриль 200°C · 15 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Кріль тушкований у рукаві</div><div class="pv-meal-sub">Духовка 180°C · 1.5 год само</div></div>
+<div class="pv-day"><div class="pv-day-header">Понеділок</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Яйця всмятку з тостами-«солдатиками»</div><div class="pv-meal-sub">Плита · 5 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Курячі стегна з пастернаком і морквою на деку</div><div class="pv-meal-sub">Духовка 200°C · 40 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Фрітата з пореєм, картоплею і чеддером</div><div class="pv-meal-sub">Духовка 180°C · 25 хв</div></div>
 </div></div>
-<div class="pv-day"><div class="pv-day-header">Середа 20</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Яйця-болтунья з сиром і зеленою цибулею</div><div class="pv-meal-sub">Плита · 5 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Кріль (залишки) + рис + огірок і редиска</div><div class="pv-meal-sub">Розігріти · 5 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Тилапія у фользі з томатами і кропом + молода картопля</div><div class="pv-meal-sub">Духовка 190°C + Аерогриль · 20 хв</div></div>
+<div class="pv-day"><div class="pv-day-header">Вівторок</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Скрембл з копченим лососем на тості</div><div class="pv-meal-sub">Плита · 6 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Пікша під сирною скоринкою + печена картопля + горошок</div><div class="pv-meal-sub">Духовка 200°C · 18 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Суп з червоної сочевиці з морквою + хліб</div><div class="pv-meal-sub">Плита · 25 хв</div></div>
 </div></div>
-<div class="pv-day"><div class="pv-day-header">Четвер 21</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Overnight oats з тертим яблуком і корицею</div><div class="pv-meal-sub">З вечора · 0 хв вранці</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Свиняча шийка на грилі + кабачок кружечками</div><div class="pv-meal-sub">Гриль · 10 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Курячі стегна в аерогрилі + рис</div><div class="pv-meal-sub">Аерогриль 190°C · 25 хв само</div></div>
+<div class="pv-day"><div class="pv-day-header">Середа</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Грецький йогурт з гранолою і клементинами</div><div class="pv-meal-sub">Без готування</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Болоньєзе з індичого фаршу з пастою (подвійний соус)</div><div class="pv-meal-sub">Плита · 25 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Лосось з броколі на деку + батат</div><div class="pv-meal-sub">Духовка 200°C · 15 хв</div></div>
 </div></div>
-<div class="pv-day"><div class="pv-day-header">П'ятниця 22</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Яєчня з редискою і зеленою цибулею</div><div class="pv-meal-sub">Плита · 5 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Яловичий стейк на грилі + картопля кубиками в аерогрилі</div><div class="pv-meal-sub">Гриль + Аерогриль · 15 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Кабачкові оладки з сиром</div><div class="pv-meal-sub">Плита · 10 хв</div></div>
+<div class="pv-day"><div class="pv-day-header">Четвер</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Манна каша з печеною грушею</div><div class="pv-meal-sub">Плита · 5 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Запечена паста із залишків болоньєзе під моцарелою</div><div class="pv-meal-sub">Духовка 190°C · 20 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Ковбаски з брюссельською капустою на деку + пюре з брукви і картоплі</div><div class="pv-meal-sub">Духовка 200°C · 25 хв</div></div>
 </div></div>
-<div class="pv-day"><div class="pv-day-header">Субота 23</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Пшоняна каша на молоці із замороженими ягодами</div><div class="pv-meal-sub">Плита · 10 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Курячі крильця в аерогрилі + молода картопля</div><div class="pv-meal-sub">Аерогриль 200°C · 25 хв само</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Свинина відбивна на грилі + гречка термосом</div><div class="pv-meal-sub">Гриль · 8 хв</div></div>
+<div class="pv-day"><div class="pv-day-header">П&#x27;ятниця</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Омлет зі шпинатом і чеддером</div><div class="pv-meal-sub">Плита · 6 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Курячий суп з локшиною і пореєм</div><div class="pv-meal-sub">Плита · 35 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Ризото в духовці з печеним гарбузом і куркою</div><div class="pv-meal-sub">Духовка 200°C · 35 хв</div></div>
 </div></div>
-<div class="pv-day"><div class="pv-day-header">Неділя 24</div><div class="pv-day-body">
-<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Французькі тости з медом</div><div class="pv-meal-sub">Плита · 8 хв</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Куряча грудка запечена з кабачком і молодою картоплею</div><div class="pv-meal-sub">Духовка 190°C · 40 хв само</div></div><hr class="pv-sep">
-<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Фриттата з кабачком, томатами і сиром</div><div class="pv-meal-sub">Плита під кришкою · 8 хв</div></div>
+<div class="pv-day"><div class="pv-day-header">Субота</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Панкейки з бананом + грецький йогурт</div><div class="pv-meal-sub">Плита · 10 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Свиняча лопатка 3 год (pulled pork) + червона капуста з яблуком + печена картопля</div><div class="pv-meal-sub">Духовка 160°C · 3 год</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Врапи із залишків свинини з огірком і йогуртовим соусом</div><div class="pv-meal-sub">Мікрохвильовка · 5 хв</div></div>
+</div></div>
+<div class="pv-day"><div class="pv-day-header">Неділя</div><div class="pv-day-body">
+<div class="pv-meal"><span class="pv-meal-label">🌅 Сніданок</span><div class="pv-meal-name">Сирна запіканка з кварку</div><div class="pv-meal-sub">Духовка 180°C · 35 хв</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">☀️ Обід</span><div class="pv-meal-name">Яловичина тушкована з бруквою, пастернаком і морквою + хліб</div><div class="pv-meal-sub">Духовка 160°C · 2.5 год</div></div>
+<hr class="pv-sep">
+<div class="pv-meal"><span class="pv-meal-label">🌙 Вечеря</span><div class="pv-meal-name">Печена картопля (jacket potato) з тунцем і кукурудзою</div><div class="pv-meal-sub">Духовка 220°C · 10 хв</div></div>
 </div></div>
 </div>
-<div class="pv-footer"></div>
+<div class="pv-foot">🥕 Пастернак · Порей · Брюссельська капуста · Червона капуста · Бруква · 🎃 Мускатний гарбуз · 🍊 Клементини · 🍐 Груші · Малюку — менше солі, ковбаски вздовж. Чоловіку +40–50% м'яса та круп.</div>
 </div>
 
 <!-- MODAL -->
@@ -175,10 +188,10 @@ body>*:not(#print-view){display:none!important;}
 </div>
 
 <header>
-<div style="font-size:20px;margin-bottom:6px;position:relative">🍽️ 👨‍👩‍👧 🌿</div>
-<h1>Меню · 19–24 Травня 2026</h1>
-<p>Для родини · Макс 10 хв активної участі · <strong style="color:#A8D5B5">Натисніть на страву — відкриється рецепт</strong></p>
-<div class="season-badge">🥒 Кабачок · Молода картопля · Редиска · Зелена цибуля · 🍓 Перша полуниця</div>
+<div style="font-size:20px;margin-bottom:6px;position:relative">🍽️ 👨‍👩‍👧 🇬🇧</div>
+<h1>Меню · 7–13 Грудня 2026</h1>
+<p>St Albans · Макс 10 хв активної участі · <strong style="color:#A8D5B5">Натисніть на страву — відкриється рецепт</strong></p>
+<div class="season-badge">🥕 Пастернак · Порей · Брюссельська капуста · Червона капуста · Бруква · 🎃 Мускатний гарбуз · 🍊 Клементини · 🍐 Груші</div>
 </header>
 
 <div class="tabs">
@@ -194,87 +207,100 @@ body>*:not(#print-view){display:none!important;}
 <strong>🎯 Щоденні цілі КБЖУ:</strong><br>
 <strong style="color:var(--brown)">👨 Чоловік (93 кг, набір м'язів):</strong> ~3 400–3 500 ккал · Б:170–200г · Ж:90–105г · В:380–420г<br>
 <strong style="color:var(--brown)">👩 Жінка:</strong> ~1 850–1 950 ккал · Б:105–125г · Ж:55–65г · В:200–220г<br>
-<strong style="color:var(--brown)">👧 Дитина (2 роки):</strong> ~1 100–1 200 ккал · порція ~1/3 від жіночої<br>
-<span style="color:var(--muted)">💡 КБЖУ під кожною стравою — тільки страви з меню. Різницю закривайте снеками: горіхи, йогурт, сир, фрукти, протеїновий коктейль.</span>
+<strong style="color:var(--brown)">👧 Донька (2.5 роки):</strong> ~1 150–1 250 ккал · порція ~1/3 від жіночої. Садок зранку (тільки снеки) — обід удома<br>
+<span style="color:var(--muted)">💡 КБЖУ під кожною стравою — тільки страви з меню. Різницю закривайте снеками: горіхи, йогурт, кварк, фрукти, протеїновий коктейль.</span>
 </div>
 
-<div class="note-box">🌿 <strong>Кінець травня в Києві:</strong> кабачок, молода картопля, редиска, тепличний огірок, зелена цибуля, перша полуниця. Тижень починається вівторком — вдома з 19 по 24. <strong>Overnight oats у вт і чт — готувати з вечора напередодні!</strong> Клацніть на назву страви щоб відкрити повний рецепт.</div>
+<div class="note-box">🇬🇧 <strong>Перший тиждень у St Albans:</strong> газова плита, електродуховка, мікрохвильовка — аерогриль і гриль замінено на деко в духовці, а мікрохвильовка пришвидшує картоплю, батат і пюре. Сезон — британський грудень: коренеплоди, порей, капусти, клементини. 🔁 — страва із залишків попереднього дня. <strong>Клацніть на назву страви</strong> щоб відкрити рецепт.</div>
+
+<!-- ПОНЕДІЛОК -->
+<div class="day-card">
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Понеділок · 7 грудня</div><div class="day-subtitle">Курячі стегна · Пастернак · Фрітата з пореєм</div></div><span class="chevron">▼</span></div>
+<div class="day-body">
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('soft_eggs_soldiers')">Яйця всмятку з тостами-«солдатиками» <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Яйця 6 хв, тости смужками. 5 хв</div><div class="meal-baby">💡 Малюк: British Lion яйця безпечні навіть некруто; тост смужками зручно тримати</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">300 ккал</span><span class="kbju-macro">Б:17 Ж:14 В:26</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">450 ккал</span><span class="kbju-macro">Б:25 Ж:20 В:42</span></div></div>
+<div class="divider"></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('chicken_parsnip_tray')">Курячі стегна з пастернаком і морквою на деку <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Все на одне деко, 200°C, 40 хв. Активно 7 хв</div><div class="meal-seasonal">🌿 Пастернак — грудневий британський коренеплід</div><div class="meal-baby">💡 Малюк: курку без шкіри дрібно, пастернак розім&#x27;яти — він солодкий</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">520 ккал</span><span class="kbju-macro">Б:36 Ж:24 В:40</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">780 ккал</span><span class="kbju-macro">Б:54 Ж:34 В:64</span></div></div>
+<div class="divider"></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('leek_potato_frittata')">Фрітата з пореєм, картоплею і чеддером <span class="meal-tech">Мікрохвильовка + Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Картопля 5 хв у мікрохвильовці, порей 4 хв на плиті, далі духовка 180°C, 25 хв</div><div class="meal-seasonal">🌿 Порей — пік сезону</div><div class="meal-baby">💡 Малюк: ідеально м&#x27;яка текстура, сиру трохи менше</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">420 ккал</span><span class="kbju-macro">Б:26 Ж:24 В:25</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">600 ккал</span><span class="kbju-macro">Б:37 Ж:34 В:36</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1240 ккал</strong> Б:79г Ж:62г В:91г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1830 ккал</strong> Б:116г Ж:88г В:142г</div></div><div class="dt-note">💡 Жінці ще ~660 ккал зі снеків. Чоловіку ще ~1620 ккал (протеїн + снеки, ~69 г білка).</div></div>
+</div>
+</div>
 
 <!-- ВІВТОРОК -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Вівторок · 19 травня</div><div class="day-subtitle">Overnight oats · Тилапія · Кріль</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Вівторок · 8 грудня</div><div class="day-subtitle">Лосось · Пікша · Сочевичний суп</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок <span class="overnight-badge">🌙 готується з вечора</span></div><button class="meal-name-btn" onclick="openRecipe('overnight_oats_banana')">Overnight oats з бананом і горіхами <span class="recipe-icon">📖</span></button><div class="meal-note">Ввечері в пн: пластівці + молоко/йогурт + мед → в холодильник. Вранці: банан + горіхи зверху. 0 хв</div><div class="meal-baby">💡 Малюк: без меду і горіхів (до 3 р горіхи — ризик). Банан розім'яти у кашу</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">280 ккал</span><span class="kbju-macro">Б:8 Ж:8 В:48</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">380 ккал</span><span class="kbju-macro">Б:11 Ж:10 В:66</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('salmon_scramble')">Скрембл з копченим лососем на тості <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Яйця на малому вогні 3 хв, лосось зверху. 6 хв</div><div class="meal-baby">💡 Малюк: окремо 2 яйця без лосося — він солоний</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">380 ккал</span><span class="kbju-macro">Б:26 Ж:20 В:24</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">540 ккал</span><span class="kbju-macro">Б:37 Ж:28 В:35</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('tilapia_airfryer_couscous')">Тилапія в аерогрилі з часником і лимоном + кус-кус <span class="meal-tech">Аерогриль</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Тилапія 200°C, 12–15 хв. Кус-кус залити окропом 1:1.5, накрити на 10 хв</div><div class="meal-baby">💡 Малюк: тилапія без кісток і дуже ніжна — перевірити, розім'яти виделкою. Кус-кус з бульйоном</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">450 ккал</span><span class="kbju-macro">Б:38 Ж:10 В:48</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">630 ккал</span><span class="kbju-macro">Б:54 Ж:14 В:66</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('haddock_cheese_potato')">Пікша під сирною скоринкою + печена картопля + горошок <span class="meal-tech">Мікрохвильовка + Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Картопля 8 хв мікрохвильовка → духовка 200°C разом з рибою, 18 хв</div><div class="meal-seasonal">🌿 Пікша (haddock) — британська зимова риба</div><div class="meal-baby">💡 Малюк: перевірити кістки, картоплю без шкірки розім&#x27;яти з горошком</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">480 ккал</span><span class="kbju-macro">Б:38 Ж:14 В:50</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">720 ккал</span><span class="kbju-macro">Б:55 Ж:20 В:80</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('rabbit_sleeve_oven')">Кріль тушкований у рукаві з морквою і цибулею <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Рукав + морква + цибуля + лавровий лист. Духовка 180°C, 1.5 год. Активної участі — 7 хв</div><div class="meal-baby">💡 Малюк: кріль дієтичний і ніжний — ідеально. М'ясо дрібно нарізати, підлива зверху</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">360 ккал</span><span class="kbju-macro">Б:32 Ж:14 В:18</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">500 ккал</span><span class="kbju-macro">Б:46 Ж:20 В:24</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1090 ккал</strong> Б:78г Ж:32г В:114г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1510 ккал</strong> Б:111г Ж:44г В:156г</div></div><div class="dt-note">💡 Жінці ще ~810 ккал зі снеків. Чоловіку ще ~1890 ккал (протеїн + снеки).</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('red_lentil_soup')">Суп з червоної сочевиці з морквою + хліб <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Все в каструлю, 25 хв на малому вогні — сочевиця розвариться сама, без блендера</div><div class="meal-seasonal">🌿 Морква і селера — зимові</div><div class="meal-baby">💡 Малюк: ідеальна текстура пюре, без гострого</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">380 ккал</span><span class="kbju-macro">Б:20 Ж:10 В:52</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">560 ккал</span><span class="kbju-macro">Б:28 Ж:14 В:80</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1240 ккал</strong> Б:84г Ж:44г В:126г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1820 ккал</strong> Б:120г Ж:62г В:195г</div></div><div class="dt-note">💡 Жінці ще ~660 ккал зі снеків. Чоловіку ще ~1630 ккал (протеїн + снеки, ~65 г білка).</div></div>
 </div>
 </div>
 
 <!-- СЕРЕДА -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Середа · 20 травня</div><div class="day-subtitle">Яйця-болтунья · Кріль залишки · Тилапія у фользі</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Середа · 9 грудня</div><div class="day-subtitle">Йогурт · Болоньєзе з індички · Лосось</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('scrambled_eggs_cheese_scallion')">Яйця-болтунья з сиром і зеленою цибулею <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Постійно мішати на малому вогні — яйця кремові. Сир тертий зверху, цибуля свіжа. 5 хв</div><div class="meal-seasonal">🌿 Зелена цибуля — свіжа, травень</div><div class="meal-baby">💡 Малюк: яйця добре прогріти, цибулі менше</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">280 ккал</span><span class="kbju-macro">Б:18 Ж:20 В:4</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">380 ккал</span><span class="kbju-macro">Б:25 Ж:26 В:6</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('yogurt_granola_clementine')">Грецький йогурт з гранолою і клементинами <span class="meal-tech">Без готування</span> <span class="recipe-icon">📖</span></button><div class="meal-note">0 хв — зібрати в мисках</div><div class="meal-seasonal">🍊 Клементини — грудень</div><div class="meal-baby">💡 Малюк: клементини без плівок дольками навпіл, граноли мало (тверда)</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">330 ккал</span><span class="kbju-macro">Б:20 Ж:12 В:36</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">480 ккал</span><span class="kbju-macro">Б:28 Ж:17 В:54</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('rabbit_rice_salad')">Кріль (залишки) + рис + свіжий огірок і редиска <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Рис відварити або термосом. Кроля розігріти 5 хв. Огірок + редиска свіжі збоку</div><div class="meal-seasonal">🌿 Редиска і тепличний огірок — сезон</div><div class="meal-baby">💡 Малюк: кріль дрібно, рис добре розварити, огірок без шкірки</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">430 ккал</span><span class="kbju-macro">Б:28 Ж:12 В:44</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">590 ккал</span><span class="kbju-macro">Б:40 Ж:16 В:62</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('turkey_bolognese_pasta')">Болоньєзе з індичого фаршу з пастою (подвійний соус) <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Фарш + овочі + томати, 20 хв під кришкою. ½ соусу — в контейнер на четвер</div><div class="meal-baby">💡 Малюк: пасту дрібніше, соус без перцю</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">560 ккал</span><span class="kbju-macro">Б:40 Ж:14 В:68</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">820 ккал</span><span class="kbju-macro">Б:58 Ж:20 В:102</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('tilapia_foil_potato')">Тилапія у фользі з томатами і кропом + молода картопля в аерогрилі <span class="meal-tech">Духовка + Аерогриль</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Тилапія + помідор + кріп у фольгу. Духовка 190°C, 20 хв. Молода картопля паралельно в аерогриль 200°C, 20 хв</div><div class="meal-seasonal">🌿 Молода картопля — кінець травня!</div><div class="meal-baby">💡 Малюк: тилапія ніжна і без кісток — ідеальна рибна вечеря</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">370 ккал</span><span class="kbju-macro">Б:30 Ж:8 В:40</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">510 ккал</span><span class="kbju-macro">Б:42 Ж:11 В:56</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1080 ккал</strong> Б:76г Ж:40г В:88г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1480 ккал</strong> Б:107г Ж:53г В:124г</div></div><div class="dt-note">💡 Середа — день риби і легкої їжі. Жінці ще ~820 ккал. Чоловіку ще ~1920 ккал.</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('salmon_broccoli_sweetpotato')">Лосось з броколі на деку + батат <span class="meal-tech">Мікрохвильовка + Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Батат 8 хв у мікрохвильовці. Лосось і броколі на деку 200°C, 15 хв</div><div class="meal-seasonal">🌿 Броколі — британська зимова</div><div class="meal-baby">💡 Малюк: батат розім&#x27;яти, броколі м&#x27;яку, рибу перевірити</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">480 ккал</span><span class="kbju-macro">Б:34 Ж:20 В:41</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">680 ккал</span><span class="kbju-macro">Б:46 Ж:28 В:61</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1370 ккал</strong> Б:94г Ж:46г В:145г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1980 ккал</strong> Б:132г Ж:65г В:217г</div></div><div class="dt-note">💡 Жінці ще ~530 ккал зі снеків. Чоловіку ще ~1470 ккал (протеїн + снеки, ~53 г білка).</div></div>
 </div>
 </div>
 
 <!-- ЧЕТВЕР -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Четвер · 21 травня</div><div class="day-subtitle">Overnight oats · Свиняча шийка · Курячі стегна</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Четвер · 10 грудня</div><div class="day-subtitle">Манна з грушею · Паста-запіканка · Ковбаски</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок <span class="overnight-badge">🌙 готується з вечора</span></div><button class="meal-name-btn" onclick="openRecipe('overnight_oats_apple')">Overnight oats з тертим яблуком і корицею <span class="recipe-icon">📖</span></button><div class="meal-note">Ввечері в ср: пластівці + кефір/молоко + кориця → в холодильник. Вранці: яблуко натерти зверху. 0 хв</div><div class="meal-baby">💡 Малюк: без кориці, яблуко розім'яти у кашу — природна солодкість</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">270 ккал</span><span class="kbju-macro">Б:7 Ж:7 В:48</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">370 ккал</span><span class="kbju-macro">Б:10 Ж:9 В:66</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('semolina_pear')">Манна каша з печеною грушею <span class="meal-tech">Плита + Мікрохвильовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Груша 2 хв у мікрохвильовці, манка 4 хв на плиті</div><div class="meal-seasonal">🍐 Груші — британський сезон</div><div class="meal-baby">💡 Малюк: без цукру — груша дає солодкість</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">290 ккал</span><span class="kbju-macro">Б:9 Ж:7 В:48</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">420 ккал</span><span class="kbju-macro">Б:13 Ж:10 В:70</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('pork_neck_zucchini_grill')">Свиняча шийка на прижимному грилі + кабачок кружечками <span class="meal-tech">Гриль</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Шийку нарізати стейками. Гриль: шийка 5+5 хв, кабачок паралельно 3+3 хв. Разом 10 хв</div><div class="meal-seasonal">🌿 Кабачок — перший травневий сезон</div><div class="meal-baby">💡 Малюк: шийку нарізати дуже дрібно, кабачок м'який після грилю</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">490 ккал</span><span class="kbju-macro">Б:34 Ж:28 В:12</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">690 ккал</span><span class="kbju-macro">Б:48 Ж:38 В:16</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('bolognese_pasta_bake')">🔁 Запечена паста із залишків болоньєзе під моцарелою <span class="meal-tech">Плита + Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Паста 8 хв, змішати з соусом, моцарела зверху, 190°C, 20 хв</div><div class="meal-baby">💡 Малюк: улюблена дитяча страва, нарізати дрібно</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">540 ккал</span><span class="kbju-macro">Б:36 Ж:18 В:58</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">780 ккал</span><span class="kbju-macro">Б:52 Ж:26 В:84</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('chicken_thighs_rice')">Курячі стегна в аерогрилі з паприкою + рис <span class="meal-tech">Аерогриль + Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Стегна натерти паприкою + сіль. Аерогриль 190°C, 25 хв. Рис термосом паралельно</div><div class="meal-baby">💡 Малюк: м'ясо без шкіри, дрібно нарізати — стегно завжди соковите</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">430 ккал</span><span class="kbju-macro">Б:30 Ж:18 В:38</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">610 ккал</span><span class="kbju-macro">Б:44 Ж:25 В:54</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1190 ккал</strong> Б:71г Ж:53г В:98г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1670 ккал</strong> Б:102г Ж:72г В:136г</div></div><div class="dt-note">💡 Четвер — м'ясний день. Жінці ще ~710 ккал. Чоловіку ще ~1730 ккал.</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('sausage_sprouts_tray_swede_mash')">Ковбаски з брюссельською капустою на деку + пюре з брукви і картоплі <span class="meal-tech">Духовка + Мікрохвильовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Деко 200°C, 25 хв. Пюре — 13 хв у мікрохвильовці, розім&#x27;яти</div><div class="meal-seasonal">🌿 Брюссельська капуста + бруква (swede) — пік сезону</div><div class="meal-baby">💡 Малюк: 1 ковбаска без шкірки, ріжемо ВЗДОВЖ (не кружечками — ризик вдавитися), капусту дрібно</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">520 ккал</span><span class="kbju-macro">Б:24 Ж:28 В:43</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">760 ккал</span><span class="kbju-macro">Б:34 Ж:42 В:62</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1350 ккал</strong> Б:69г Ж:53г В:149г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1960 ккал</strong> Б:99г Ж:78г В:216г</div></div><div class="dt-note">💡 Жінці ще ~550 ккал зі снеків. Чоловіку ще ~1490 ккал (протеїн + снеки, ~86 г білка).</div></div>
 </div>
 </div>
 
-<!-- П'ЯТНИЦЯ -->
+<!-- П&#X27;ЯТНИЦЯ -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">П'ятниця · 22 травня</div><div class="day-subtitle">Яєчня · Яловичий стейк · Кабачкові оладки</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">П&#x27;ятниця · 11 грудня</div><div class="day-subtitle">Омлет зі шпинатом · Курячий суп · Ризото з гарбузом</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('fried_eggs_radish_scallion')">Яєчня з редискою і зеленою цибулею <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Яєчня класична, редиска і цибуля свіжими зверху або збоку. 5 хв</div><div class="meal-seasonal">🌿 Редиска + зелена цибуля — сезонна пара</div><div class="meal-baby">💡 Малюк: яйця добре прожарити, редиску натерти дрібно</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">250 ккал</span><span class="kbju-macro">Б:14 Ж:18 В:6</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">350 ккал</span><span class="kbju-macro">Б:20 Ж:24 В:8</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('spinach_cheese_omelette')">Омлет зі шпинатом і чеддером <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Шпинат 1 хв, яйця, кришка 4 хв. 6 хв</div><div class="meal-baby">💡 Малюк: шпинат дрібно порізати</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">310 ккал</span><span class="kbju-macro">Б:22 Ж:22 В:6</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">440 ккал</span><span class="kbju-macro">Б:31 Ж:31 В:9</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('beef_steak_potato')">Яловичий стейк на прижимному грилі + картопля кубиками в аерогрилі <span class="meal-tech">Гриль + Аерогриль</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Картопля в аерогриль першою — 200°C, 20 хв. Стейк на гриль 5+5 хв. Відпочити 3 хв</div><div class="meal-baby">💡 Малюк: яловичину нарізати дрібно, картоплю розім'яти</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">520 ккал</span><span class="kbju-macro">Б:38 Ж:22 В:40</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">730 ккал</span><span class="kbju-macro">Б:54 Ж:30 В:56</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('chicken_noodle_leek_soup')">Курячий суп з локшиною і пореєм <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Курка вариться 25 хв сама. Половину курки — на вечерю</div><div class="meal-seasonal">🌿 Порей</div><div class="meal-baby">💡 Малюк: локшину порізати коротко, курку волокнами</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">420 ккал</span><span class="kbju-macro">Б:32 Ж:12 В:46</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">620 ккал</span><span class="kbju-macro">Б:46 Ж:18 В:68</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('zucchini_fritters')">Кабачкові оладки з тертим сиром <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Кабачок тертий + яйце + борошно + сир. Відтиснути воду — важливо! Смажити по 3 хв кожна. 10 хв</div><div class="meal-seasonal">🌿 Кабачок — сезон</div><div class="meal-baby">💡 Малюк: оладки м'які — ідеально. Сметана або йогурт зверху</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">320 ккал</span><span class="kbju-macro">Б:12 Ж:16 В:30</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">430 ккал</span><span class="kbju-macro">Б:16 Ж:20 В:42</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1090 ккал</strong> Б:64г Ж:56г В:76г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1510 ккал</strong> Б:90г Ж:74г В:106г</div></div><div class="dt-note">💡 П'ятниця — яловичина і легка вечеря. Жінці ще ~810 ккал. Чоловіку ще ~1890 ккал.</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('oven_risotto_squash_chicken')">🔁 Ризото в духовці з печеним гарбузом і куркою <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Рис + бульйон під фольгою 200°C, 35 хв без помішування. Гарбуз печеться поруч</div><div class="meal-seasonal">🌿 Мускатний гарбуз (butternut squash)</div><div class="meal-baby">💡 Малюк: кремова м&#x27;яка страва — ідеально</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">540 ккал</span><span class="kbju-macro">Б:30 Ж:16 В:69</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">790 ккал</span><span class="kbju-macro">Б:44 Ж:22 В:104</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1270 ккал</strong> Б:84г Ж:50г В:121г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1850 ккал</strong> Б:121г Ж:71г В:181г</div></div><div class="dt-note">💡 Жінці ще ~630 ккал зі снеків. Чоловіку ще ~1600 ккал (протеїн + снеки, ~64 г білка).</div></div>
 </div>
 </div>
 
 <!-- СУБОТА -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Субота · 23 травня</div><div class="day-subtitle">Пшоняна каша · Крильця · Свинина відбивна</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Субота · 12 грудня</div><div class="day-subtitle">Панкейки · Pulled pork · Червона капуста</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('millet_porridge_berries')">Пшоняна каша на молоці із замороженими ягодами <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Пшоно промити гарячою водою. Молоко + вода + пшоно, 10 хв. Ягоди зверху при подачі</div><div class="meal-baby">💡 Малюк: пшоняна каша ідеальна — гладенька, солодкувата, ягоди охолоджують порцію</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">270 ккал</span><span class="kbju-macro">Б:6 Ж:6 В:52</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">370 ккал</span><span class="kbju-macro">Б:9 Ж:8 В:72</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('banana_pancakes')">Панкейки з бананом + грецький йогурт <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Тісто 3 хв, смажити 2 партії. ~10 хв</div><div class="meal-baby">💡 Малюк: без меду, панкейки шматочками</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">400 ккал</span><span class="kbju-macro">Б:16 Ж:12 В:57</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">580 ккал</span><span class="kbju-macro">Б:24 Ж:17 В:83</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('chicken_wings_potato')">Курячі крильця в аерогрилі + молода картопля <span class="meal-tech">Аерогриль</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Крильця + паприка + сіль. Аерогриль 200°C, 25 хв. Картопля цілою поряд — не чистити</div><div class="meal-seasonal">🌿 Молода картопля — шкірка їстівна</div><div class="meal-baby">💡 Малюк: м'ясо зняти з кістки, дрібно. Картоплю розім'яти</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">490 ккал</span><span class="kbju-macro">Б:32 Ж:26 В:26</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">690 ккал</span><span class="kbju-macro">Б:46 Ж:36 В:36</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('pulled_pork_red_cabbage')">Свиняча лопатка 3 год (pulled pork) + червона капуста з яблуком + печена картопля <span class="meal-tech">Духовка + Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Лопатка під фольгою 160°C, 3 год — поставити зранку. Капуста тушкується 40 хв сама</div><div class="meal-seasonal">🌿 Червона капуста + британські яблука</div><div class="meal-baby">💡 Малюк: м&#x27;ясо волокнами дрібно, капусти трохи (кислувата)</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">600 ккал</span><span class="kbju-macro">Б:40 Ж:26 В:52</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">900 ккал</span><span class="kbju-macro">Б:60 Ж:38 В:80</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('pork_chop_buckwheat')">Свинина відбивна на прижимному грилі + гречка термосом <span class="meal-tech">Гриль + Термос</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Гречка в термос зі окропом 1:2 за 20 хв до їжі. Відбивні на гриль 5+5 хв. Разом 8 хв</div><div class="meal-baby">💡 Малюк: відбивну нарізати дрібно, гречку без солі або дуже трохи</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">440 ккал</span><span class="kbju-macro">Б:30 Ж:20 В:36</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">620 ккал</span><span class="kbju-macro">Б:44 Ж:28 В:50</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1200 ккал</strong> Б:68г Ж:52г В:114г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1680 ккал</strong> Б:99г Ж:72г В:158г</div></div><div class="dt-note">💡 Субота — вихідний. Жінці ще ~700 ккал. Чоловіку ще ~1720 ккал зі снеків і протеїну.</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('pork_wraps')">🔁 Врапи із залишків свинини з огірком і йогуртовим соусом <span class="meal-tech">Мікрохвильовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Свинину 2 хв розігріти, загорнути. 5 хв</div><div class="meal-baby">💡 Малюк: не загортати — розкласти шматочками на тарілці</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">450 ккал</span><span class="kbju-macro">Б:30 Ж:16 В:46</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">650 ккал</span><span class="kbju-macro">Б:44 Ж:22 В:69</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1450 ккал</strong> Б:86г Ж:54г В:155г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>2130 ккал</strong> Б:128г Ж:77г В:232г</div></div><div class="dt-note">💡 Жінці ще ~450 ккал зі снеків. Чоловіку ще ~1320 ккал (протеїн + снеки, ~57 г білка).</div></div>
 </div>
 </div>
 
 <!-- НЕДІЛЯ -->
 <div class="day-card">
-<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Неділя · 24 травня</div><div class="day-subtitle">Французькі тости · Грудка запечена · Фриттата</div></div><span class="chevron">▼</span></div>
+<div class="day-header" onclick="toggleDay(this)"><div><div class="day-title">Неділя · 13 грудня</div><div class="day-subtitle">Сирна запіканка · Рагу з яловичини · Jacket potato</div></div><span class="chevron">▼</span></div>
 <div class="day-body">
-<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('french_toast')">Французькі тости з медом <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Хліб + яйце + молоко → вмочити → смажити 3 хв з кожного боку. 8 хв. Мед або ягоди зверху</div><div class="meal-baby">💡 Малюк: без меду (до 1 р), можна з ягодами або просто так — дітям обожнюють</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">320 ккал</span><span class="kbju-macro">Б:12 Ж:14 В:40</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">440 ккал</span><span class="kbju-macro">Б:16 Ж:18 В:56</span></div></div>
+<div class="meal"><div class="meal-label">🌅 Сніданок</div><button class="meal-name-btn" onclick="openRecipe('quark_bake')">Сирна запіканка з кварку <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Змішати 5 хв, духовка 180°C, 35 хв</div><div class="meal-baby">💡 Малюк: улюблена — подати з йогуртом</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">380 ккал</span><span class="kbju-macro">Б:30 Ж:12 В:38</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">540 ккал</span><span class="kbju-macro">Б:42 Ж:17 В:55</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('chicken_breast_zucchini_potato')">Куряча грудка запечена з кабачком і молодою картоплею <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Все на одне деко: грудка + кабачок + картопля + олія + паприка. Духовка 190°C, 40 хв само</div><div class="meal-seasonal">🌿 Кабачок + молода картопля — обидва в сезоні</div><div class="meal-baby">💡 Малюк: все м'яке після духовки — грудку розтягнути волокнами, картоплю розім'яти</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">460 ккал</span><span class="kbju-macro">Б:38 Ж:12 В:42</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">650 ккал</span><span class="kbju-macro">Б:54 Ж:16 В:60</span></div></div>
+<div class="meal"><div class="meal-label">☀️ Обід</div><button class="meal-name-btn" onclick="openRecipe('beef_root_stew')">Яловичина тушкована з бруквою, пастернаком і морквою + хліб <span class="meal-tech">Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Все в каструлю з кришкою, 160°C, 2.5 год. Активно 10 хв</div><div class="meal-seasonal">🌿 Бруква + пастернак + морква</div><div class="meal-baby">💡 Малюк: м&#x27;ясо розпадається волокнами, овочі розім&#x27;яти</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">520 ккал</span><span class="kbju-macro">Б:40 Ж:18 В:50</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">780 ккал</span><span class="kbju-macro">Б:58 Ж:26 В:78</span></div></div>
 <div class="divider"></div>
-<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('frittata_zucchini')">Фриттата з кабачком, томатами і твердим сиром <span class="meal-tech">Плита</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Кабачок + помідор на пан 3 хв. Яйця вилити зверху. Накрити, 6–8 хв. Сир зверху. Не мішати!</div><div class="meal-seasonal">🌿 Кабачок сезонний</div><div class="meal-baby">💡 Малюк: фриттата рівна і зручна для нарізання — дітям подобається "запіканка"</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">300 ккал</span><span class="kbju-macro">Б:20 Ж:20 В:8</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">410 ккал</span><span class="kbju-macro">Б:28 Ж:26 В:10</span></div></div>
-<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1080 ккал</strong> Б:70г Ж:46г В:90г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1500 ккал</strong> Б:98г Ж:60г В:126г</div></div><div class="dt-note">💡 Неділя — легкий і відновний день. Жінці ще ~820 ккал. Чоловіку ще ~1900 ккал.</div></div>
+<div class="meal"><div class="meal-label">🌙 Вечеря</div><button class="meal-name-btn" onclick="openRecipe('jacket_potato_tuna_corn')">Печена картопля (jacket potato) з тунцем і кукурудзою <span class="meal-tech">Мікрохвильовка + Духовка</span> <span class="recipe-icon">📖</span></button><div class="meal-note">Картопля 12 хв у мікрохвильовці + 10 хв у духовці 220°C для хрусткої шкірки</div><div class="meal-baby">💡 Малюк: без шкірки, начинку розім&#x27;яти з картоплею</div><div class="meal-kbju"><span class="kbju-person">👩</span><span class="kbju-kcal">420 ккал</span><span class="kbju-macro">Б:28 Ж:8 В:59</span><span class="kbju-bar">|</span><span class="kbju-person">👨</span><span class="kbju-kcal">620 ккал</span><span class="kbju-macro">Б:40 Ж:12 В:88</span></div></div>
+<div class="day-totals"><div class="dt-title">📊 Підсумок дня</div><div class="dt-row"><div class="dt-person">👩 <strong>1320 ккал</strong> Б:98г Ж:38г В:147г</div><span class="dt-sep">|</span><div class="dt-person">👨 <strong>1940 ккал</strong> Б:140г Ж:55г В:221г</div></div><div class="dt-note">💡 Жінці ще ~580 ккал зі снеків. Чоловіку ще ~1510 ккал (протеїн + снеки, ~45 г білка).</div></div>
 </div>
 </div>
 
@@ -282,81 +308,100 @@ body>*:not(#print-view){display:none!important;}
 
 <!-- ПОКУПКИ -->
 <div class="section" id="section-shop">
-<div class="note-box"><strong>Натисніть на продукт</strong> — щоб позначити як куплений ✅ &nbsp;🌿 — сезонні травневі продукти. Стан зберігається у Google Sheets.</div>
+<div class="note-box"><strong>Натисніть на продукт</strong> — щоб позначити як куплений ✅ &nbsp;🌿 — сезонні грудневі продукти. Стан зберігається у Google Sheets. Все є в Tesco / Sainsbury's / Aldi; кварк — Lidl або Tesco.</div>
 <div class="sync-bar">
 <span class="sync-dot" id="syncDot"></span>
 <span class="sync-status" id="syncStatus">Підключення до Google Sheets…</span>
 <button class="btn-reset" id="btnReset" onclick="resetAll()" disabled>🗑️ Скинути всі</button>
 </div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🥩</span><span class="shop-cat-title">М'ясо та риба</span></div><div class="shop-items">
-<div class="shop-item" data-key="Tilapiya_file_500g" onclick="toggleItem(this)"><span class="cb">☐</span> Тилапія філе — 500 г <span style="color:var(--muted)">(вт обід + ср вечеря)</span></div>
-<div class="shop-item" data-key="Kril_1sht" onclick="toggleItem(this)"><span class="cb">☐</span> Кріль — 1 шт <span style="color:var(--muted)">(вт вечеря + ср обід залишки)</span></div>
-<div class="shop-item" data-key="Svynyacha_shyika_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Свиняча шийка — 600 г <span style="color:var(--muted)">(чт обід)</span></div>
-<div class="shop-item" data-key="Kuryachi_stegna_800g" onclick="toggleItem(this)"><span class="cb">☐</span> Курячі стегна — 800 г <span style="color:var(--muted)">(чт вечеря)</span></div>
-<div class="shop-item" data-key="Yalovychyna_steiky_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Яловичина (стейки) — 600 г <span style="color:var(--muted)">(пт обід)</span></div>
-<div class="shop-item" data-key="Kuryachi_kryltsya_800g" onclick="toggleItem(this)"><span class="cb">☐</span> Курячі крильця — 800 г <span style="color:var(--muted)">(сб обід)</span></div>
-<div class="shop-item" data-key="Svynyna_vidbyv_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Свинина (відбивні) — 600 г <span style="color:var(--muted)">(сб вечеря)</span></div>
-<div class="shop-item" data-key="Kuryacha_grudka_500g" onclick="toggleItem(this)"><span class="cb">☐</span> Куряча грудка — 500 г <span style="color:var(--muted)">(нд обід)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🥩</span><span class="shop-cat-title">М&#x27;ясо та риба</span></div><div class="shop-items">
+<div class="shop-item" data-key="Kuryachi_stegna_kistka_1200g" onclick="toggleItem(this)"><span class="cb">☐</span> Курячі стегна з кісткою — 1.2 кг <span style="color:var(--muted)">(пн)</span></div>
+<div class="shop-item" data-key="Kopchenyi_losos_120g" onclick="toggleItem(this)"><span class="cb">☐</span> Копчений лосось — 120 г <span style="color:var(--muted)">(вт)</span></div>
+<div class="shop-item" data-key="Piksha_haddock_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Пікша (haddock) філе — 600 г <span style="color:var(--muted)">(вт)</span></div>
+<div class="shop-item" data-key="Indychyi_farsh_1kg" onclick="toggleItem(this)"><span class="cb">☐</span> Індичий фарш — 1 кг <span style="color:var(--muted)">(ср, чт)</span></div>
+<div class="shop-item" data-key="Losos_file_500g" onclick="toggleItem(this)"><span class="cb">☐</span> Лосось філе — 500 г <span style="color:var(--muted)">(ср)</span></div>
+<div class="shop-item" data-key="Kovbasky_svynyachi_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Свинячі ковбаски ≥80% м&#x27;яса — 8–10 шт <span style="color:var(--muted)">(чт)</span></div>
+<div class="shop-item" data-key="Kuryachi_stegna_bez_kistky_800g" onclick="toggleItem(this)"><span class="cb">☐</span> Курячі стегна без кістки — 800 г <span style="color:var(--muted)">(пт)</span></div>
+<div class="shop-item" data-key="Svynyacha_lopatka_1500g" onclick="toggleItem(this)"><span class="cb">☐</span> Свиняча лопатка без кістки — 1.5 кг <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Yalovychyna_tushkuvannya_800g" onclick="toggleItem(this)"><span class="cb">☐</span> Яловичина для тушкування — 800 г <span style="color:var(--muted)">(нд)</span></div>
 </div></div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🌿</span><span class="shop-cat-title">Сезонні овочі та зелень</span></div><div class="shop-items">
-<div class="shop-item" data-key="Kabachok_6sht" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Кабачок — 6 шт <span style="color:var(--muted)">(чт, пт, нд)</span></div>
-<div class="shop-item" data-key="Moloda_kartoplya_1kg" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Молода картопля — 1 кг <span style="color:var(--muted)">(ср вечеря, сб, нд)</span></div>
-<div class="shop-item" data-key="Redyska_1puchok" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Редиска — 1 пучок <span style="color:var(--muted)">(пт, ср обід)</span></div>
-<div class="shop-item" data-key="Zelena_tsybulya_2puchky" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Зелена цибуля — 2 пучки <span style="color:var(--muted)">(ср, пт)</span></div>
-<div class="shop-item" data-key="Krip_1puchok" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Кріп — 1 пучок <span style="color:var(--muted)">(ср вечеря)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🌿</span><span class="shop-cat-title">Сезонні овочі (грудень, UK)</span></div><div class="shop-items">
+<div class="shop-item" data-key="Pasternak_800g" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Пастернак — 800 г <span style="color:var(--muted)">(пн, нд)</span></div>
+<div class="shop-item" data-key="Porei_3sht" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Порей — 3 шт <span style="color:var(--muted)">(пн, пт)</span></div>
+<div class="shop-item" data-key="Bryusselska_kapusta_400g" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Брюссельська капуста — 400 г <span style="color:var(--muted)">(чт)</span></div>
+<div class="shop-item" data-key="Chervona_kapusta_pol" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Червона капуста — ½ качана <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Bryukva_swede_1sht" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Бруква (swede) — 1 шт <span style="color:var(--muted)">(чт, нд)</span></div>
+<div class="shop-item" data-key="Muskatnyi_garbuz_1sht" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Мускатний гарбуз (butternut) — 1 шт <span style="color:var(--muted)">(пт)</span></div>
+<div class="shop-item" data-key="Brokoli_1sht" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Броколі — 1 головка <span style="color:var(--muted)">(ср)</span></div>
+<div class="shop-item" data-key="Selera_steblova_1puchok" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Селера стеблова — 1 пучок <span style="color:var(--muted)">(вт, ср)</span></div>
+<div class="shop-item" data-key="Shpynat_100g" onclick="toggleItem(this)"><span class="cb">☐</span><span class="seasonal-dot">🌿</span> Шпинат — 100 г <span style="color:var(--muted)">(пт)</span></div>
 </div></div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🥦</span><span class="shop-cat-title">Решта овочів</span></div><div class="shop-items">
-<div class="shop-item" data-key="Pomidory_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Помідори — 3 шт <span style="color:var(--muted)">(ср вечеря, нд фриттата)</span></div>
-<div class="shop-item" data-key="Kartoplya_600g" onclick="toggleItem(this)"><span class="cb">☐</span> Картопля — 600 г <span style="color:var(--muted)">(пт обід)</span></div>
-<div class="shop-item" data-key="Morkva_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Морква — 3 шт <span style="color:var(--muted)">(вт кріль)</span></div>
-<div class="shop-item" data-key="Tsybulya_4sht" onclick="toggleItem(this)"><span class="cb">☐</span> Цибуля — 4 шт <span style="color:var(--muted)">(вт кріль)</span></div>
-<div class="shop-item" data-key="Chasnik_1golovka" onclick="toggleItem(this)"><span class="cb">☐</span> Часник — 1 головка</div>
-<div class="shop-item" data-key="Ogirky_2sht" onclick="toggleItem(this)"><span class="cb">☐</span> Огірки тепличні — 2 шт <span style="color:var(--muted)">(ср обід)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🥔</span><span class="shop-cat-title">Решта овочів</span></div><div class="shop-items">
+<div class="shop-item" data-key="Kartoplya_baking_8sht" onclick="toggleItem(this)"><span class="cb">☐</span> Картопля для запікання (baking) — 8 шт <span style="color:var(--muted)">(вт, нд)</span></div>
+<div class="shop-item" data-key="Kartoplya_2kg" onclick="toggleItem(this)"><span class="cb">☐</span> Картопля звичайна — 2 кг <span style="color:var(--muted)">(пн, чт, сб)</span></div>
+<div class="shop-item" data-key="Batat_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Батат — 3 шт <span style="color:var(--muted)">(ср)</span></div>
+<div class="shop-item" data-key="Morkva_1kg" onclick="toggleItem(this)"><span class="cb">☐</span> Морква — 1 кг <span style="color:var(--muted)">(пн, вт, ср, пт, нд)</span></div>
+<div class="shop-item" data-key="Tsybulya_7sht" onclick="toggleItem(this)"><span class="cb">☐</span> Цибуля — 7 шт</div>
+<div class="shop-item" data-key="Chervona_tsybulya_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Червона цибуля — 3 шт <span style="color:var(--muted)">(чт)</span></div>
+<div class="shop-item" data-key="Chasnyk_1golovka" onclick="toggleItem(this)"><span class="cb">☐</span> Часник — 1 головка</div>
+<div class="shop-item" data-key="Ogirky_2sht" onclick="toggleItem(this)"><span class="cb">☐</span> Огірки — 2 шт <span style="color:var(--muted)">(сб)</span></div>
 </div></div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🍎</span><span class="shop-cat-title">Фрукти</span></div><div class="shop-items">
-<div class="shop-item" data-key="Banany_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Банани — 3 шт <span style="color:var(--muted)">(вт overnight)</span></div>
-<div class="shop-item" data-key="Yabluka_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Яблука — 3 шт <span style="color:var(--muted)">(чт overnight)</span></div>
-<div class="shop-item" data-key="Lymony_2sht" onclick="toggleItem(this)"><span class="cb">☐</span> Лимони — 2 шт <span style="color:var(--muted)">(вт, ср тилапія)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🍊</span><span class="shop-cat-title">Фрукти</span></div><div class="shop-items">
+<div class="shop-item" data-key="Klementyny_1sitka" onclick="toggleItem(this)"><span class="cb">☐</span> Клементини — 1 сітка <span style="color:var(--muted)">(ср + снеки)</span></div>
+<div class="shop-item" data-key="Grushi_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Груші — 3 шт <span style="color:var(--muted)">(чт)</span></div>
+<div class="shop-item" data-key="Yabluka_2sht" onclick="toggleItem(this)"><span class="cb">☐</span> Яблука — 2 шт <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Banany_3sht" onclick="toggleItem(this)"><span class="cb">☐</span> Банани — 3 шт <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Lymon_1sht" onclick="toggleItem(this)"><span class="cb">☐</span> Лимон — 1 шт <span style="color:var(--muted)">(вт, ср, сб)</span></div>
 </div></div>
 
 <div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🥚</span><span class="shop-cat-title">Яйця та молочне</span></div><div class="shop-items">
-<div class="shop-item" data-key="Yaytsa_20sht" onclick="toggleItem(this)"><span class="cb">☐</span> Яйця — 20 шт</div>
-<div class="shop-item" data-key="Moloko_800ml" onclick="toggleItem(this)"><span class="cb">☐</span> Молоко — 800 мл <span style="color:var(--muted)">(overnight, каша, тости)</span></div>
-<div class="shop-item" data-key="Kefir_500ml" onclick="toggleItem(this)"><span class="cb">☐</span> Кефір або йогурт натуральний — 500 мл <span style="color:var(--muted)">(overnight)</span></div>
-<div class="shop-item" data-key="Maslo_vershkove_100g" onclick="toggleItem(this)"><span class="cb">☐</span> Масло вершкове — 100 г</div>
-<div class="shop-item" data-key="Syr_tverdyi_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Сир твердий — 200 г <span style="color:var(--muted)">(ср, пт оладки, нд фриттата)</span></div>
-<div class="shop-item" data-key="Smetana_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Сметана — 200 г <span style="color:var(--muted)">(до оладок, опціонально)</span></div>
+<div class="shop-item" data-key="Yaitsya_30sht" onclick="toggleItem(this)"><span class="cb">☐</span> Яйця (British Lion) — 30 шт</div>
+<div class="shop-item" data-key="Moloko_2l" onclick="toggleItem(this)"><span class="cb">☐</span> Молоко — 2 л <span style="color:var(--muted)">(пн, вт, чт, пт, сб)</span></div>
+<div class="shop-item" data-key="Grecky_yogurt_1kg" onclick="toggleItem(this)"><span class="cb">☐</span> Грецький йогурт — 1 кг <span style="color:var(--muted)">(ср, сб, нд)</span></div>
+<div class="shop-item" data-key="Kvark_500g" onclick="toggleItem(this)"><span class="cb">☐</span> Кварк (Quark) — 500 г <span style="color:var(--muted)">(нд)</span></div>
+<div class="shop-item" data-key="Chedder_300g" onclick="toggleItem(this)"><span class="cb">☐</span> Чеддер — 300 г <span style="color:var(--muted)">(пн, вт, пт, нд)</span></div>
+<div class="shop-item" data-key="Motsarela_terta_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Моцарела терта — 200 г <span style="color:var(--muted)">(чт)</span></div>
+<div class="shop-item" data-key="Parmezan_60g" onclick="toggleItem(this)"><span class="cb">☐</span> Пармезан — 60 г <span style="color:var(--muted)">(пт)</span></div>
+<div class="shop-item" data-key="Maslo_vershkove_250g" onclick="toggleItem(this)"><span class="cb">☐</span> Вершкове масло — 250 г</div>
 </div></div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🌾</span><span class="shop-cat-title">Крупи, борошно та хліб</span></div><div class="shop-items">
-<div class="shop-item" data-key="Vivisyani_plastivtsi_300g" onclick="toggleItem(this)"><span class="cb">☐</span> Вівсяні пластівці — 300 г <span style="color:var(--muted)">(вт + чт overnight)</span></div>
-<div class="shop-item" data-key="Kus_kus_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Кус-кус — 200 г <span style="color:var(--muted)">(вт обід)</span></div>
-<div class="shop-item" data-key="Rys_300g" onclick="toggleItem(this)"><span class="cb">☐</span> Рис — 300 г <span style="color:var(--muted)">(ср обід, чт вечеря)</span></div>
-<div class="shop-item" data-key="Grechka_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Гречка — 200 г <span style="color:var(--muted)">(сб вечеря)</span></div>
-<div class="shop-item" data-key="Pshonayana_krupa_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Пшоняна крупа — 200 г <span style="color:var(--muted)">(сб сніданок)</span></div>
-<div class="shop-item" data-key="Boroshno_100g" onclick="toggleItem(this)"><span class="cb">☐</span> Борошно — 100 г <span style="color:var(--muted)">(пт оладки)</span></div>
-<div class="shop-item" data-key="Khlib_tosty" onclick="toggleItem(this)"><span class="cb">☐</span> Хліб / тости <span style="color:var(--muted)">(нд французькі тости)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🌾</span><span class="shop-cat-title">Крупи, паста та хліб</span></div><div class="shop-items">
+<div class="shop-item" data-key="Khlib_tostovyi_2" onclick="toggleItem(this)"><span class="cb">☐</span> Хліб тостовий — 2 буханці <span style="color:var(--muted)">(пн, вт, нд)</span></div>
+<div class="shop-item" data-key="Pasta_penne_1kg" onclick="toggleItem(this)"><span class="cb">☐</span> Паста penne — 1 кг <span style="color:var(--muted)">(ср, чт)</span></div>
+<div class="shop-item" data-key="Sochevytsya_chervona_250g" onclick="toggleItem(this)"><span class="cb">☐</span> Червона сочевиця — 250 г <span style="color:var(--muted)">(вт)</span></div>
+<div class="shop-item" data-key="Lokshyna_yaiechna_150g" onclick="toggleItem(this)"><span class="cb">☐</span> Яєчна локшина — 150 г <span style="color:var(--muted)">(пт)</span></div>
+<div class="shop-item" data-key="Rys_arborio_300g" onclick="toggleItem(this)"><span class="cb">☐</span> Рис арборіо — 300 г <span style="color:var(--muted)">(пт)</span></div>
+<div class="shop-item" data-key="Manna_semolina_200g" onclick="toggleItem(this)"><span class="cb">☐</span> Манна крупа (semolina) — 200 г <span style="color:var(--muted)">(чт, нд)</span></div>
+<div class="shop-item" data-key="Granola_1pachka" onclick="toggleItem(this)"><span class="cb">☐</span> Гранола — 1 пачка <span style="color:var(--muted)">(ср)</span></div>
+<div class="shop-item" data-key="Boroshno_250g" onclick="toggleItem(this)"><span class="cb">☐</span> Борошно — 250 г <span style="color:var(--muted)">(сб, нд)</span></div>
+<div class="shop-item" data-key="Tortylyi_8sht" onclick="toggleItem(this)"><span class="cb">☐</span> Тортильї великі — 8 шт <span style="color:var(--muted)">(сб)</span></div>
 </div></div>
 
-<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🫙</span><span class="shop-cat-title">Заморожені та горіхи</span></div><div class="shop-items">
-<div class="shop-item" data-key="Yagody_zamorzhenyi_200g" onclick="toggleItem(this)"><span class="cb">☐</span>🫐 Ягоди заморожені — 200 г <span style="color:var(--muted)">(сб каша)</span></div>
-<div class="shop-item" data-key="Gorixy_100g" onclick="toggleItem(this)"><span class="cb">☐</span> Горіхи (мигдаль або волоські) — 100 г <span style="color:var(--muted)">(вт overnight)</span></div>
+<div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🫙</span><span class="shop-cat-title">Консерви та заморожені</span></div><div class="shop-items">
+<div class="shop-item" data-key="Tomaty_konserv_3banky" onclick="toggleItem(this)"><span class="cb">☐</span> Томати консервовані — 3 банки <span style="color:var(--muted)">(вт, ср)</span></div>
+<div class="shop-item" data-key="Tomatna_pasta_1" onclick="toggleItem(this)"><span class="cb">☐</span> Томатна паста — 1 тюбик <span style="color:var(--muted)">(ср, нд)</span></div>
+<div class="shop-item" data-key="Tunets_2banky" onclick="toggleItem(this)"><span class="cb">☐</span> Тунець у власному соку — 2 банки <span style="color:var(--muted)">(нд)</span></div>
+<div class="shop-item" data-key="Kukurudza_1banka" onclick="toggleItem(this)"><span class="cb">☐</span> Кукурудза консервована — 1 банка <span style="color:var(--muted)">(нд)</span></div>
+<div class="shop-item" data-key="Goroshok_zamor_300g" onclick="toggleItem(this)"><span class="cb">☐</span> Горошок заморожений — 300 г <span style="color:var(--muted)">(вт)</span></div>
 </div></div>
 
 <div class="shop-cat"><div class="shop-cat-header"><span class="shop-cat-icon">🧂</span><span class="shop-cat-title">Олії, спеції, інше</span></div><div class="shop-items">
-<div class="shop-item" data-key="Olyvkova_oliya" onclick="toggleItem(this)"><span class="cb">☐</span> Оливкова олія</div>
-<div class="shop-item" data-key="Sonyashnykova_oliya" onclick="toggleItem(this)"><span class="cb">☐</span> Соняшникова олія</div>
+<div class="shop-item" data-key="Oliya" onclick="toggleItem(this)"><span class="cb">☐</span> Олія соняшникова/оливкова</div>
+<div class="shop-item" data-key="Bulyon_kubyky" onclick="toggleItem(this)"><span class="cb">☐</span> Бульйонні кубики low salt <span style="color:var(--muted)">(вт, пт, нд)</span></div>
 <div class="shop-item" data-key="Sil_perets" onclick="toggleItem(this)"><span class="cb">☐</span> Сіль, чорний перець</div>
-<div class="shop-item" data-key="Papryka" onclick="toggleItem(this)"><span class="cb">☐</span> Паприка солодка</div>
-<div class="shop-item" data-key="Korytsia" onclick="toggleItem(this)"><span class="cb">☐</span> Кориця</div>
-<div class="shop-item" data-key="Lavrovyi_lyst" onclick="toggleItem(this)"><span class="cb">☐</span> Лавровий лист</div>
+<div class="shop-item" data-key="Papryka_solodka" onclick="toggleItem(this)"><span class="cb">☐</span> Паприка солодка <span style="color:var(--muted)">(вт, сб)</span></div>
+<div class="shop-item" data-key="Chebrets_oregano" onclick="toggleItem(this)"><span class="cb">☐</span> Чебрець і орегано сушені <span style="color:var(--muted)">(пн, ср, нд)</span></div>
+<div class="shop-item" data-key="Lavrovyi_lyst" onclick="toggleItem(this)"><span class="cb">☐</span> Лавровий лист <span style="color:var(--muted)">(пт, нд)</span></div>
+<div class="shop-item" data-key="Korytsya" onclick="toggleItem(this)"><span class="cb">☐</span> Кориця <span style="color:var(--muted)">(чт)</span></div>
 <div class="shop-item" data-key="Med" onclick="toggleItem(this)"><span class="cb">☐</span> Мед</div>
-<div class="shop-item" data-key="Rukav_zapikannya" onclick="toggleItem(this)"><span class="cb">☐</span> Рукав для запікання <span style="color:var(--muted)">(вт кріль)</span></div>
-<div class="shop-item" data-key="Foliga_zapikannya" onclick="toggleItem(this)"><span class="cb">☐</span> Фольга для запікання <span style="color:var(--muted)">(ср тилапія)</span></div>
+<div class="shop-item" data-key="Tsukor_korychnevyi" onclick="toggleItem(this)"><span class="cb">☐</span> Цукор (білий + коричневий), ванільний цукор <span style="color:var(--muted)">(сб, нд)</span></div>
+<div class="shop-item" data-key="Rozpushuvach" onclick="toggleItem(this)"><span class="cb">☐</span> Розпушувач <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Otset_yabluchnyi" onclick="toggleItem(this)"><span class="cb">☐</span> Яблучний оцет <span style="color:var(--muted)">(сб)</span></div>
+<div class="shop-item" data-key="Pergament_folga" onclick="toggleItem(this)"><span class="cb">☐</span> Пергамент + фольга <span style="color:var(--muted)">(ср, пт, сб)</span></div>
 </div></div>
 
 </div><!-- /section-shop -->
@@ -364,103 +409,784 @@ body>*:not(#print-view){display:none!important;}
 
 <script>
 var R = {
-overnight_oats_banana:{title:"Overnight oats з бананом і горіхами",meta:'<span class="badge badge-stove">З вечора</span> · 0 хв вранці',
-ing:[{t:"Вівсяні пластівці (звичайні, не швидкі) — 80 г"},{t:"Молоко або йогурт натуральний — 150 мл"},{t:"Банан — 1 шт",s:1},{t:"Горіхи (мигдаль або волоські) — 1 ст.л."},{t:"Мед — 1 ч.л. (тільки дорослим)"},{t:"Щіпка солі"}],
-steps:["ВВЕЧЕРІ: пластівці + молоко/йогурт + мед + щіпка солі — перемішати у скляній банці або контейнері.","Накрити кришкою, поставити в холодильник на ніч (мінімум 6 годин).","ВРАНЦІ: дістати з холодильника. Банан нарізати кружечками зверху.","Насипати горіхи. Їсти холодним або залишити на 10 хв при кімнатній температурі.","Консистенцію регулювати: якщо густо — додати молока."],
-tip:"💡 Overnight oats — ніяких зусиль вранці! Звичайні пластівці дають кращу текстуру ніж швидкі. Малюку: без меду і горіхів (алергени), банан розім'яти прямо у кашу — дитина отримає ніжне однорідне пюре."},
-
-tilapia_airfryer_couscous:{title:"Тилапія в аерогрилі з часником і лимоном + кус-кус",meta:'<span class="badge badge-air">Аерогриль</span> · 5 хв · 15 хв само',
-ing:[{t:"Філе тилапії — 500 г (2–3 шматки)"},{t:"Кус-кус — 200 г"},{t:"Часник — 3 зубці"},{t:"Лимон — ½ шт"},{t:"Оливкова олія — 2 ст.л."},{t:"Сіль, чорний перець"}],
-steps:["Тилапію посолити, поперчити. Натерти подрібненим часником, збризнути олією.","Аерогриль 200°C, 12–15 хв. Файно перевернути на 7-й хвилині.","Паралельно: кус-кус залити підсоленим окропом 1:1.5, накрити кришкою або тарілкою, залишити 10 хв.","Кус-кус розпушити виделкою, крапля олії.","Тилапія готова коли легко розпадається на пластівці. Лимонний сік зверху при подачі."],
-tip:"💡 Тилапія — бюджетна, ніжна, практично без кісток. Аерогриль дає легку скоринку. Малюку ідеально: ретельно перевірити на кістки і розім'яти виделкою. Кус-кус залити більшою кількістю води для малюка — буде м'якший."},
-
-rabbit_sleeve_oven:{title:"Кріль тушкований у рукаві з морквою і цибулею",meta:'<span class="badge badge-oven">Духовка</span> · 7 хв · 1.5 год само',
-ing:[{t:"Кріль — 1 шт (розрізати на порції)"},{t:"Морква — 2 шт (кружечками)"},{t:"Цибуля — 2 шт (чвертями)"},{t:"Часник — 3 зубці"},{t:"Оливкова олія — 2 ст.л."},{t:"Лавровий лист — 2 шт"},{t:"Сіль, чорний перець"}],
-steps:["Кроля розрізати на порції: 2 задні ніжки, 2 передні, спина 2–3 частини.","Посолити, поперчити, збризнути олією — перемішати руками.","Скласти в рукав для запікання: кріль + морква + цибуля + часник + лавровий лист.","Рукав зав'язати, зробити 2–3 проколи зубочисткою для пари.","Духовка 180°C, 1 год 30 хв. М'ясо само сходить з кісток — готово."],
-tip:"💡 Кріль у рукаві — дієтичне і ніжне м'ясо, тушкується у власному соку. Залишки (мінімум половина) — на наступний день обід. Малюку: кріль ідеальний — легкотравний, без алергенів, розім'яти з підливою."},
-
-scrambled_eggs_cheese_scallion:{title:"Яйця-болтунья з сиром і зеленою цибулею",meta:'<span class="badge badge-stove">Плита</span> · 5 хв',
-ing:[{t:"Яйця — 4 шт"},{t:"Твердий сир — 50 г (натерти)"},{t:"Зелена цибуля — 3–4 пера",s:1},{t:"Вершкове масло — 1 ч.л."},{t:"Сіль — щіпка"}],
-steps:["Яйця розбити у миску, додати щіпку солі, злегка збити виделкою.","На сковороді на малому вогні розтопити масло.","Вилити яйця і одразу почати безперервно помішувати лопаткою — великими колами.","Знімати з вогню кожні 30 секунд, продовжуючи мішати — яйця не мають бути сухими.","Зняти з вогню коли ще трохи рідкуваті. Зверху: сир тертий + нарізана цибуля. Подавати одразу."],
-tip:"💡 Секрет болтуньї — малий вогонь і постійний рух. Не пересмажити! Яйця дозрівають після зняття з вогню. Малюку — яйця потрібно добре прогріти, тому дитині доготовити трохи довше."},
-
-rabbit_rice_salad:{title:"Кріль (залишки) + рис + свіжий огірок і редиска",meta:'<span class="badge badge-stove">Плита</span> · 5 хв (розігріти)',
-ing:[{t:"Кріль тушкований (залишки) — порції на сім'ю"},{t:"Рис — 200 г"},{t:"Огірок тепличний — 2 шт",s:1},{t:"Редиска — 4–5 шт",s:1},{t:"Зелена цибуля — 2–3 пера",s:1},{t:"Оливкова олія — 1 ст.л."},{t:"Сіль"}],
-steps:["Рис відварити або термосом (окріп 1:2, 20 хв).","Кроля розігріти на сковороді з невеликою кількістю води або підливи, 5 хв під кришкою.","Огірок нарізати кружечками, редиску — тонкими кружечками.","Цибулю нарізати дрібно.","Подати рис + кріль + свіжі овочі поряд. Олія + сіль на овочі."],
-tip:"💡 Залишки кроля — один з найсмачніших обідів! Рагу насичується за ніч. Редиска і огірок освіжають важчу страву. Малюку — кріль дрібно, рис без солі, огірок без шкірки."},
-
-tilapia_foil_potato:{title:"Тилапія у фользі з томатами і кропом + молода картопля",meta:'<span class="badge badge-oven">Духовка</span><span class="badge badge-air">Аерогриль</span> · 5 хв · 20 хв само',
-ing:[{t:"Філе тилапії — 250 г (залишки)"},{t:"Помідор — 1 шт (кружечками)"},{t:"Кріп свіжий — ½ пучка",s:1},{t:"Часник — 1 зубець"},{t:"Лимон — ½ шт"},{t:"Молода картопля — 400 г (дрібна)",s:1},{t:"Оливкова олія — 2 ст.л."},{t:"Сіль"}],
-steps:["Тилапію посолити. Покласти на аркуш фольги.","Зверху: кружечки помідора, часник, кріп. Лимонний сік, краплина олії.","Загорнути фольгу щільно. Духовка 190°C, 20 хв.","Молоду картоплю (цілою, не чистити!) промити, збризнути олією, щіпка солі.","Аерогриль 200°C, 20 хв паралельно. Шкірка буде хрусткою."],
-tip:"💡 Тилапія у фользі — ніжна і дієтична. Молода картопля не вимагає чищення — шкірка їстівна і корисна. Малюку: рибу ретельно перевірити (тилапія майже без кісток), розім'яти. Картоплю розім'яти."},
-
-overnight_oats_apple:{title:"Overnight oats з тертим яблуком і корицею",meta:'<span class="badge badge-stove">З вечора</span> · 0 хв вранці',
-ing:[{t:"Вівсяні пластівці (звичайні) — 80 г"},{t:"Кефір або молоко — 150 мл"},{t:"Яблуко — 1 шт (натерти вранці)",s:1},{t:"Кориця — дрібка"},{t:"Мед — 1 ч.л. (дорослим)"},{t:"Щіпка солі"}],
-steps:["ВВЕЧЕРІ В СЕРЕДУ: пластівці + кефір/молоко + кориця + мед + сіль — перемішати у банці.","Накрити, в холодильник на ніч.","ВРАНЦІ: яблуко натерти на крупній тертці зверху прямо перед їжею.","Перемішати або залишити шарами — красиво і смачно.","За бажанням — ще трохи меду або щіпка кориці зверху."],
-tip:"💡 Кефір дає легку кислинку і пробіотики. Яблуко додається вранці — не темніє у каші. Малюку: без кориці і меду, яблуко розім'яти у кашу — природна солодкість без цукру."},
-
-pork_neck_zucchini_grill:{title:"Свиняча шийка на прижимному грилі + кабачок кружечками",meta:'<span class="badge badge-grill">Гриль</span> · 10 хв',
-ing:[{t:"Свиняча шийка — 600 г (нарізати стейками 1.5 см)"},{t:"Кабачок — 2 шт",s:1},{t:"Часник — 2 зубці"},{t:"Оливкова олія — 2 ст.л."},{t:"Сіль, чорний перець"}],
-steps:["Шийку нарізати стейками завтовшки 1.5 см. Посолити, поперчити.","Кабачок нарізати кружечками 1.5 см. Збризнути олією, сіль.","Гриль розігріти. Стейки — 5 хв (не відкривати!), перевернути — ще 5 хв.","Кабачок на гриль паралельно або після стейків: 3 хв + 3 хв.","М'ясу дати відпочити 3 хв перед подачею."],
-tip:"💡 Шийка — найсоковитіша частина свинини для грилю, завдяки жировим прожилкам. Кабачок на грилі дає красиві смужки і м'яку текстуру. Малюку: шийку дрібно нарізати, кабачок після грилю м'який і легкий для жування."},
-
-chicken_thighs_rice:{title:"Курячі стегна в аерогрилі з паприкою + рис",meta:'<span class="badge badge-air">Аерогриль</span> · 5 хв · 25 хв само',
-ing:[{t:"Курячі стегна — 800 г (4–5 шт)"},{t:"Рис — 200 г"},{t:"Паприка солодка — 1 ч.л."},{t:"Часник — 2 зубці"},{t:"Оливкова олія — 2 ст.л."},{t:"Сіль, чорний перець"}],
-steps:["Стегна натерти сіллю + паприка + подрібнений часник + олія.","Аерогриль 190°C, 25 хв. Перевернути на 12-й хвилині.","Рис термосом: залити окропом 1:2, накрити, 20 хв.","Або рис відварити звичайно: 1:2 вода, 18 хв.","Готовність стегон: проткнути — сік прозорий."],
-tip:"💡 Стегна завжди соковитіші за грудку — менше шансів пересушити. Аерогриль дає хрустку шкірку. Малюку: м'ясо зняти зі шкіри і дрібно нарізати — стегно дуже ніжне."},
-
-fried_eggs_radish_scallion:{title:"Яєчня з редискою і зеленою цибулею",meta:'<span class="badge badge-stove">Плита</span> · 5 хв',
-ing:[{t:"Яйця — 4 шт"},{t:"Редиска — 5–6 шт",s:1},{t:"Зелена цибуля — 3–4 пера",s:1},{t:"Вершкове масло — 1 ч.л."},{t:"Сіль"}],
-steps:["Редиску нарізати тонкими кружечками. Цибулю — дрібно.","На сковороді розтопити масло.","Вбити яйця, посолити. Середній вогонь.","Смажити 3 хв — до схоплення білка. Жовток за смаком (рідкий або твердий).","Подати: яєчня + редиска + цибуля зверху або збоку свіжими."],
-tip:"💡 Свіжа редиска і цибуля — весняний акцент до простої яєчні. Редиска і тепло не дружать, тому додавати свіжою. Малюку: яйця добре прожарити, редиску натерти дрібно або дати окремо."},
-
-beef_steak_potato:{title:"Яловичий стейк на прижимному грилі + картопля кубиками в аерогрилі",meta:'<span class="badge badge-grill">Гриль</span><span class="badge badge-air">Аерогриль</span> · 5 хв · 20 хв само',
-ing:[{t:"Яловичина (стейки, вирізка або антрекот) — 600 г"},{t:"Картопля — 600 г (кубиками 2 см)"},{t:"Часник — 2 зубці"},{t:"Оливкова олія — 3 ст.л."},{t:"Сіль, чорний перець, розмарин (за бажанням)"}],
-steps:["Картоплю нарізати кубиками 2 см. Збризнути олією, сіль. Аерогриль 200°C, 20 хв — запустити першою.","Стейки посолити, поперчити. Дати постояти 5 хв при кімнатній температурі.","Гриль розігріти на максимум. Стейки — 5 хв, перевернути, ще 5 хв. Не відкривати!","Стейки зняти, накрити фольгою на 3–4 хв — м'ясо відпочиває і стає соковитішим.","Подати з картоплею. Нарізати стейк впоперек волокон."],
-tip:"💡 Яловичий стейк — найкраще medium (рожевий всередині). Але якщо є сумніви — доготовити до well done. Малюку: яловичину дрібно нарізати, картоплю розім'яти."},
-
-zucchini_fritters:{title:"Кабачкові оладки з тертим сиром",meta:'<span class="badge badge-stove">Плита</span> · 10 хв',
-ing:[{t:"Кабачок — 2 шт",s:1},{t:"Яйця — 2 шт"},{t:"Борошно — 4 ст.л."},{t:"Твердий сир — 80 г (натерти дрібно)"},{t:"Сіль"},{t:"Соняшникова олія для смаження"},{t:"Сметана або йогурт — для подачі"}],
-steps:["Кабачок натерти на крупній тертці. Посолити, залишити 5 хв. ВАЖЛИВО: відтиснути зайву воду руками або через марлю.","Яйця + борошно + сир тертий + кабачок — перемішати до однорідності.","Сковорода + олія, середній вогонь. Столовою ложкою викласти оладки.","Смажити 3 хв до золотистої скоринки, перевернути, ще 3 хв.","Подати зі сметаною або йогуртом."],
-tip:"💡 Відтискання води — головний секрет: якщо не відтиснути, оладки будуть розпадатися. Сир дає пікантність і допомагає оладкам тримати форму. Малюку: оладки м'які і смачні — ідеальна вечеря."},
-
-millet_porridge_berries:{title:"Пшоняна каша на молоці із замороженими ягодами",meta:'<span class="badge badge-stove">Плита</span> · 10 хв',
-ing:[{t:"Пшоняна крупа (дрібна) — 150 г"},{t:"Молоко — 350 мл"},{t:"Вода — 200 мл"},{t:"Ягоди заморожені — 150 г"},{t:"Мед — 1 ч.л. (дорослим)"},{t:"Вершкове масло — 1 ч.л."},{t:"Щіпка солі"}],
-steps:["Пшоно промити ГАРЯЧОЮ водою кілька разів — прибирає гіркоту.","Молоко + вода + щіпка солі — довести до кипіння.","Пшоно всипати, зменшити вогонь до мінімуму. Варити 8–10 хв, помішуючи.","Масло розмішати. Розлити по тарілках.","Зверху — заморожені ягоди. За 2–3 хв вони розтануть і дадуть красивий колір і кислинку. Мед — дорослим."],
-tip:"💡 Промивання гарячою водою — обов'язково для пшона, інакше гірчить. Ягоди охолоджують порцію і природно підсолоджують — малюку ідеально без цукру."},
-
-chicken_wings_potato:{title:"Курячі крильця в аерогрилі + молода картопля",meta:'<span class="badge badge-air">Аерогриль</span> · 5 хв · 25 хв само',
-ing:[{t:"Курячі крильця — 800 г"},{t:"Молода картопля — 500 г (дрібна, не чистити)",s:1},{t:"Паприка солодка — 1 ч.л."},{t:"Часник — 2 зубці"},{t:"Оливкова олія — 3 ст.л."},{t:"Сіль, чорний перець"}],
-steps:["Крильця натерти паприкою + сіль + подрібнений часник + олія.","Картоплю (цілою, без чищення!) збризнути олією, посолити.","Якщо аерогриль великий: картопля знизу, крильця зверху. Або окремими партіями.","Аерогриль 200°C, 25 хв. На 12-й хвилині перевернути крильця.","Картопля готова коли м'яка всередині (зубочистка заходить легко). Крильця — золотисті."],
-tip:"💡 Молода картопля не вимагає чищення — шкірка тонка, ніжна і їстівна. Крильця в аерогрилі хрусткіші ніж у духовці. Малюку: м'ясо зняти з кісток, дрібно. Картоплю розім'яти."},
-
-pork_chop_buckwheat:{title:"Свинина відбивна на прижимному грилі + гречка термосом",meta:'<span class="badge badge-grill">Гриль</span> · 8 хв',
-ing:[{t:"Свинина (корейка або окіст) — 600 г (відбивні 1 см)"},{t:"Гречка — 200 г"},{t:"Олія — 1 ст.л."},{t:"Сіль, чорний перець"},{t:"Часник — 1 зубець (за бажанням)"}],
-steps:["За 20 хв до їжі: гречку залити окропом 1:2 у термосі (або каструля з кришкою + рушник). Не варити!","Відбивні посолити, поперчити з обох боків.","Прижимний гриль на максимум. Відбивні — 4–5 хв (не відкривати).","Перевірити: сік при проколюванні прозорий — готово.","Гречку розпушити виделкою, крапля олії. Подати разом."],
-tip:"💡 Гречка термосом — взагалі без варіння, зберігає всі вітаміни. Відбивна тонка — готується швидко. Малюку: відбивну дрібно нарізати, гречку без солі або мінімум."},
-
-french_toast:{title:"Французькі тости з медом",meta:'<span class="badge badge-stove">Плита</span> · 8 хв',
-ing:[{t:"Хліб (батон або тостовий) — 4–6 скибок"},{t:"Яйця — 3 шт"},{t:"Молоко — 80 мл"},{t:"Вершкове масло — 20 г"},{t:"Мед або ягоди — для подачі"},{t:"Щіпка солі, щіпка цукру (за бажанням)"}],
-steps:["Яйця + молоко + щіпка солі + щіпка цукру — збити виделкою у плоскій мисці.","Хліб вмочити у яєчну суміш з обох боків (30 секунд кожна сторона).","На сковороді розтопити масло на середньому вогні.","Тости смажити 2–3 хв з кожного боку до золотистої скоринки.","Подати з медом, свіжими або замороженими ягодами."],
-tip:"💡 Батон або вчорашній хліб — кращий вибір, він більше вбирає яєчну суміш і не розпадається. Малюку без меду, можна з бананом або просто так — діти обожнюють!"},
-
-chicken_breast_zucchini_potato:{title:"Куряча грудка запечена з кабачком і молодою картоплею",meta:'<span class="badge badge-oven">Духовка</span> · 7 хв · 40 хв само',
-ing:[{t:"Куряча грудка — 500 г"},{t:"Кабачок — 2 шт (кружечками)",s:1},{t:"Молода картопля — 400 г (цілою або навпіл)",s:1},{t:"Часник — 3 зубці"},{t:"Оливкова олія — 3 ст.л."},{t:"Паприка — 1 ч.л."},{t:"Сіль, чорний перець"}],
-steps:["Грудку нарізати великими шматками або залишити цілою (якщо ціла — збільшити час до 45 хв).","Кабачок — кружечками 1.5 см. Картоплю — цілою (якщо дрібна) або навпіл.","Все на деко: грудка + кабачок + картопля. Часник, олія, паприка, сіль — перемішати руками.","Духовка 190°C, 40 хв. Картопля і грудка мають зарум'янитися.","Перевірити грудку: проткнути — сік прозорий."],
-tip:"💡 Все на одне деко — мінімум посуду. Кабачок виділяє сік і зволожує грудку. Молода картопля не вимагає чищення. Малюку: грудку розтягнути волокнами, картоплю розім'яти прямо з соком від деко."},
-
-frittata_zucchini:{title:"Фриттата з кабачком, томатами і твердим сиром",meta:'<span class="badge badge-stove">Плита</span> · 8 хв',
-ing:[{t:"Яйця — 5 шт"},{t:"Кабачок — 1 шт (тонкими кружечками)",s:1},{t:"Помідор — 1 шт (кубиками)"},{t:"Твердий сир — 80 г (натерти)"},{t:"Оливкова олія — 1 ст.л."},{t:"Сіль, чорний перець"}],
-steps:["Кабачок нарізати тонкими кружечками 0.5 см. На сковороді з олією — 2–3 хв до легкого рум'янцю.","Помідор кубиками додати до кабачку, 1 хв.","Яйця збити з сіллю і перцем. Вилити рівномірно поверх овочів.","ВАЖЛИВО: не мішати! Накрити кришкою. Середній вогонь, 6–8 хв.","Зверху насипати тертий сир. Ще 1 хв під кришкою. Готово коли центр не тремтить."],
-tip:"💡 Фриттата ≠ омлет: не мішати, дати схопитися знизу і парою зверху. Можна довести під гриль духовки 2 хв для рум'яної шапки. Малюку: нарізати трикутниками — зручно тримати руками."}
+"soft_eggs_soldiers": {
+"title": "Яйця всмятку з тостами-«солдатиками»",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 5 хв",
+"ing": [
+{
+"t": "Яйця — 6 шт (з лого British Lion)"
+},
+{
+"t": "Хліб тостовий — 6 скибок"
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Закип'ятити воду в ковшику.",
+"Яйця прямо з холодильника обережно опустити ложкою. Варити 6 хв (жовток рідкий) або 7 хв (кремовий).",
+"Тим часом підсмажити хліб у тостері або на сухій сковороді, змастити маслом.",
+"Тости нарізати смужками-«солдатиками».",
+"Яйця в підставки, зрізати верхівку — макати тости в жовток."
+],
+"tip": "💡 Британська класика для дітей. Яйця з червоним левом (British Lion) у UK офіційно безпечні некруто навіть для малюків. Активно — 5 хв."
+},
+"chicken_parsnip_tray": {
+"title": "Курячі стегна з пастернаком і морквою на деку",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span> · 7 хв · 40 хв само",
+"ing": [
+{
+"t": "Курячі стегна з кісткою і шкірою — 1.2 кг (8 шт)"
+},
+{
+"t": "Пастернак — 500 г",
+"s": 1
+},
+{
+"t": "Морква — 4 шт",
+"s": 1
+},
+{
+"t": "Цибуля — 1 шт"
+},
+{
+"t": "Олія — 2 ст.л."
+},
+{
+"t": "Мед — 1 ч.л. (за бажанням)"
+},
+{
+"t": "Чебрець сушений, сіль, перець"
+}
+],
+"steps": [
+"Духовку на 200°C.",
+"Пастернак і моркву нарізати брусками 1.5 см (пастернак не чистити, тільки помити), цибулю часточками.",
+"Овочі на деко, олія, сіль, чебрець — перемішати руками.",
+"Стегна посолити і покласти зверху шкірою догори.",
+"Духовка 40–45 хв. За 10 хв до кінця пастернак збризнути медом — карамелізується."
+],
+"tip": "💡 Один лоток — одна мийка. Пастернак після запікання солодкий, як батат — діти люблять. Малюку курку без шкіри."
+},
+"leek_potato_frittata": {
+"title": "Фрітата з пореєм, картоплею і чеддером",
+"meta": "<span class=\"badge badge-micro\">Мікрохвильовка<\/span><span class=\"badge badge-stove\">Плита<\/span><span class=\"badge badge-oven\">Духовка<\/span> · 9 хв · 25 хв само",
+"ing": [
+{
+"t": "Яйця — 8 шт"
+},
+{
+"t": "Порей — 1 шт",
+"s": 1
+},
+{
+"t": "Картопля — 400 г"
+},
+{
+"t": "Чеддер — 100 г (натерти)"
+},
+{
+"t": "Молоко — 50 мл"
+},
+{
+"t": "Вершкове масло — 15 г"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Картоплю кубиками 1 см у мисці з 2 ст.л. води, накрити тарілкою — мікрохвильовка 5 хв.",
+"Порей кільцями (тільки білу і світло-зелену частину), промити, обсмажити на маслі 4 хв.",
+"Яйця збити з молоком, сіллю і половиною сиру.",
+"Змастити форму ~20×25 см, викласти картоплю і порей, залити яйцями, решту сиру зверху.",
+"Духовка 180°C, 25 хв — до золотистого верху і пружної середини."
+],
+"tip": "💡 Духовка вже гаряча після обіду — заощаджує час. Залишок фрітати — холодна закуска для чоловіка."
+},
+"salmon_scramble": {
+"title": "Скрембл з копченим лососем на тості",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 6 хв",
+"ing": [
+{
+"t": "Яйця — 7 шт"
+},
+{
+"t": "Копчений лосось — 120 г"
+},
+{
+"t": "Хліб — 5 скибок"
+},
+{
+"t": "Молоко — 2 ст.л."
+},
+{
+"t": "Вершкове масло — 15 г"
+},
+{
+"t": "Чорний перець"
+}
+],
+"steps": [
+"Хліб у тостер.",
+"Яйця збити з молоком (сіль не потрібна — лосось солоний).",
+"На маслі на МАЛОМУ вогні, постійно повільно помішуючи лопаткою, 3 хв.",
+"Зняти з вогню, коли ще трохи вологі — дійдуть самі.",
+"Скрембл на тост, зверху лосось шматочками, перець."
+],
+"tip": "💡 Малюку — 2 яйця окремо до додавання лосося, з дрібкою сиру."
+},
+"haddock_cheese_potato": {
+"title": "Пікша під сирною скоринкою + печена картопля + горошок",
+"meta": "<span class=\"badge badge-micro\">Мікрохвильовка<\/span><span class=\"badge badge-oven\">Духовка<\/span> · 8 хв · 18 хв само",
+"ing": [
+{
+"t": "Пікша (haddock) філе — 600 г",
+"s": 1
+},
+{
+"t": "Картопля для запікання (baking potatoes) — 4 великі"
+},
+{
+"t": "Чеддер — 80 г (натерти)"
+},
+{
+"t": "Хлібні крихти — 30 г (1 скибка, натерти)"
+},
+{
+"t": "Горошок заморожений — 300 г"
+},
+{
+"t": "Лимон — ½ шт"
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Картоплю помити, наколоти виделкою, мікрохвильовка 8 хв на повній потужності.",
+"Духовка 200°C. Картоплю перекласти на деко.",
+"Рибу у змащену форму, посолити, збризнути лимоном. Сир + крихти — шаром зверху.",
+"Рибу і картоплю в духовку разом, 18 хв.",
+"Горошок з 1 ст.л. води — мікрохвильовка 3 хв, шматочок масла. Картоплю розрізати хрестом, масло всередину."
+],
+"tip": "💡 Пікша — найпопулярніша риба Британії, ніжна і майже без кісток. Мікрохвильовка + духовка = хрустка печена картопля за 25 хв замість 70."
+},
+"red_lentil_soup": {
+"title": "Суп з червоної сочевиці з морквою",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 6 хв · 25 хв само",
+"ing": [
+{
+"t": "Червона сочевиця — 250 г"
+},
+{
+"t": "Морква — 2 шт (натерти)",
+"s": 1
+},
+{
+"t": "Цибуля — 1 шт"
+},
+{
+"t": "Селера стеблова — 2 стебла",
+"s": 1
+},
+{
+"t": "Томати консервовані — 1 банка"
+},
+{
+"t": "Бульйонний кубик (low salt) — 1 шт"
+},
+{
+"t": "Олія — 1 ст.л."
+},
+{
+"t": "Паприка солодка — ½ ч.л."
+},
+{
+"t": "Хліб для подачі"
+}
+],
+"steps": [
+"Цибулю і селеру дрібно, моркву на тертці. Олія в каструлі — 3 хв.",
+"Сочевицю промити до прозорої води.",
+"Додати сочевицю, томати, паприку, кубик і 1.2 л гарячої води.",
+"Кришка, малий вогонь, 25 хв, помішати 1–2 рази.",
+"Сочевиця розвариться сама — суп густий і кремовий без блендера. Посолити до смаку."
+],
+"tip": "💡 Червона сочевиця — 24 г білка на 100 г сухої, і найшвидша з бобових. Малюку — ідеальна консистенція."
+},
+"yogurt_granola_clementine": {
+"title": "Грецький йогурт з гранолою і клементинами",
+"meta": "<span class=\"badge badge-none\">Без готування<\/span> · 2 хв",
+"ing": [
+{
+"t": "Грецький йогурт — 450 г"
+},
+{
+"t": "Гранола — 100 г"
+},
+{
+"t": "Клементини — 3–4 шт",
+"s": 1
+},
+{
+"t": "Мед — 1 ч.л. дорослим"
+}
+],
+"steps": [
+"Йогурт по мисках (чоловіку ~250 г).",
+"Клементини почистити, дольки навпіл.",
+"Гранолу зверху безпосередньо перед подачею — щоб хрустіла.",
+"Дорослим — мед."
+],
+"tip": "💡 Для вищого білка — йогурт 0% Fage/Total або Skyr (~10 г білка/100 г). Малюку граноли мало: тверді шматочки."
+},
+"turkey_bolognese_pasta": {
+"title": "Болоньєзе з індичого фаршу з пастою",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 10 хв · 20 хв само",
+"ing": [
+{
+"t": "Індичий фарш — 1 кг (на 2 дні)"
+},
+{
+"t": "Цибуля — 2 шт"
+},
+{
+"t": "Морква — 2 шт",
+"s": 1
+},
+{
+"t": "Селера стеблова — 2 стебла",
+"s": 1
+},
+{
+"t": "Часник — 2 зубці"
+},
+{
+"t": "Томати консервовані — 2 банки"
+},
+{
+"t": "Томатна паста — 2 ст.л."
+},
+{
+"t": "Орегано — 1 ч.л."
+},
+{
+"t": "Паста (penne) — 500 г на сьогодні"
+},
+{
+"t": "Олія, сіль"
+}
+],
+"steps": [
+"Цибулю, моркву, селеру — дрібно (або натерти). Часник подавити.",
+"Фарш на олії, великий вогонь, 5 хв, розбиваючи лопаткою.",
+"Овочі — ще 3 хв.",
+"Томати, томатна паста, орегано, сіль. Кришка, малий вогонь 20 хв.",
+"Паралельно відварити пасту. ПОЛОВИНУ соусу охолодити і в холодильник — на запіканку в четвер."
+],
+"tip": "💡 Індичий фарш — менше жиру, ніж яловичий, але стільки ж білка. Готуємо раз — їмо двічі."
+},
+"salmon_broccoli_sweetpotato": {
+"title": "Лосось з броколі на деку + батат",
+"meta": "<span class=\"badge badge-micro\">Мікрохвильовка<\/span><span class=\"badge badge-oven\">Духовка<\/span> · 7 хв · 15 хв само",
+"ing": [
+{
+"t": "Лосось філе — 500 г (4 шматки)"
+},
+{
+"t": "Броколі — 1 головка",
+"s": 1
+},
+{
+"t": "Батат — 3 шт"
+},
+{
+"t": "Олія — 1 ст.л."
+},
+{
+"t": "Лимон — ½ шт"
+},
+{
+"t": "Вершкове масло — 10 г"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Батат наколоти виделкою, мікрохвильовка 8 хв.",
+"Духовка 200°C. Деко з пергаментом.",
+"Броколі суцвіттями, лосось шкірою донизу — на деко. Олія, сіль, лимонний сік.",
+"Духовка 15 хв.",
+"Батат розрізати, масло, розім'яти виделкою прямо в шкірці."
+],
+"tip": "💡 Батат у мікрохвильовці виходить як печений. Малюку — розім'ятий батат з лососем = яскраве помаранчеве пюре."
+},
+"semolina_pear": {
+"title": "Манна каша з печеною грушею",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span><span class=\"badge badge-micro\">Мікрохвильовка<\/span> · 6 хв",
+"ing": [
+{
+"t": "Манна крупа (semolina) — 120 г"
+},
+{
+"t": "Молоко — 800 мл"
+},
+{
+"t": "Груші — 2–3 шт",
+"s": 1
+},
+{
+"t": "Кориця — дрібка"
+},
+{
+"t": "Вершкове масло — 15 г"
+},
+{
+"t": "Цукор — 1 ч.л. дорослим"
+}
+],
+"steps": [
+"Груші кубиками в мисці, кориця, мікрохвильовка 2 хв.",
+"Молоко довести до кипіння.",
+"Манку всипати тонкою цівкою, постійно помішуючи віничком — без грудочок.",
+"Малий вогонь 3–4 хв, масло.",
+"Розкласти, груша зверху."
+],
+"tip": "💡 Semolina в UK — у відділі борошна/пудингів (Tesco, Sainsbury's). Малюку без цукру."
+},
+"bolognese_pasta_bake": {
+"title": "Запечена паста з болоньєзе під моцарелою",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span><span class=\"badge badge-oven\">Духовка<\/span> · 5 хв · 20 хв само",
+"ing": [
+{
+"t": "Залишок болоньєзе з середи"
+},
+{
+"t": "Паста (penne) — 500 г"
+},
+{
+"t": "Моцарела терта — 200 г"
+},
+{
+"t": "Олія для форми"
+}
+],
+"steps": [
+"Пасту відварити на 2 хв менше, ніж на пачці.",
+"Злити, змішати з холодним соусом прямо у формі.",
+"Моцарелу зверху.",
+"Духовка 190°C, 20 хв — до рум'яного сиру."
+],
+"tip": "💡 Соус уже готовий — активно 3–5 хв. Моцарела тягнеться — дітям весело."
+},
+"sausage_sprouts_tray_swede_mash": {
+"title": "Ковбаски з брюссельською капустою + пюре з брукви і картоплі",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span><span class=\"badge badge-micro\">Мікрохвильовка<\/span> · 8 хв · 25 хв само",
+"ing": [
+{
+"t": "Свинячі ковбаски (≥80% м'яса) — 8–10 шт (~600 г)"
+},
+{
+"t": "Брюссельська капуста — 400 г",
+"s": 1
+},
+{
+"t": "Червона цибуля — 3 шт"
+},
+{
+"t": "Бруква (swede) — ½ шт (~500 г)",
+"s": 1
+},
+{
+"t": "Картопля — 500 г"
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Молоко — 50 мл"
+},
+{
+"t": "Олія, сіль, перець"
+}
+],
+"steps": [
+"Духовка 200°C. Капусту навпіл, цибулю часточками, олія, сіль — на деко разом з ковбасками.",
+"Духовка 25 хв, перевернути на 12-й хвилині.",
+"Брукву і картоплю почистити, кубиками 2 см, в миску з 3 ст.л. води, накрити.",
+"Мікрохвильовка 13 хв, перемішати посередині.",
+"Злити воду, розім'яти з маслом, молоком і перцем."
+],
+"tip": "💡 «Bangers and mash» по-британськи. ⚠️ Малюку ковбаски БЕЗ шкірки і нарізати ВЗДОВЖ — круглі шматочки небезпечні. Брюссельська капуста на деку солодка, без гіркоти."
+},
+"spinach_cheese_omelette": {
+"title": "Омлет зі шпинатом і чеддером",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 6 хв",
+"ing": [
+{
+"t": "Яйця — 7 шт"
+},
+{
+"t": "Шпинат свіжий — 100 г",
+"s": 1
+},
+{
+"t": "Чеддер — 60 г (натерти)"
+},
+{
+"t": "Молоко — 2 ст.л."
+},
+{
+"t": "Вершкове масло — 10 г"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Яйця збити з молоком і сіллю.",
+"Масло на сковороді, шпинат — 1 хв до зм'якшення.",
+"Залити яйцями, розподілити.",
+"Кришка, середній вогонь 4 хв.",
+"Сир зверху — ще 1 хв під кришкою. Скласти навпіл."
+],
+"tip": "💡 Шпинат сильно зменшується — 100 г це жменя. Малюку дрібно порізати."
+},
+"chicken_noodle_leek_soup": {
+"title": "Курячий суп з локшиною і пореєм",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 8 хв · 30 хв само",
+"ing": [
+{
+"t": "Курячі стегна без кістки — 800 г (½ на ризото)"
+},
+{
+"t": "Порей — 1 шт",
+"s": 1
+},
+{
+"t": "Морква — 2 шт",
+"s": 1
+},
+{
+"t": "Цибуля — 1 шт (ціла)"
+},
+{
+"t": "Яєчна локшина / вермішель — 150 г"
+},
+{
+"t": "Лавровий лист — 2 шт"
+},
+{
+"t": "Бульйонний кубик — 1 шт"
+},
+{
+"t": "Сіль, перець"
+}
+],
+"steps": [
+"У каструлю 2.2 л води: курка цілими стегнами, ціла цибуля, морква кружечками, лавр, кубик.",
+"Довести до кипіння, зняти піну, малий вогонь 25 хв.",
+"Курку дістати. ПОЛОВИНУ відкласти + 900 мл бульйону відлити в банку — на ризото.",
+"Решту курки розібрати волокнами назад у суп, цибулю і лавр викинути.",
+"Порей кільцями і локшину — 6 хв. Посолити."
+],
+"tip": "💡 Один суп — дві страви: бульйон і курка йдуть на вечірнє ризото. Малюку локшину порізати."
+},
+"oven_risotto_squash_chicken": {
+"title": "Ризото в духовці з печеним гарбузом і куркою",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span> · 8 хв · 35 хв само",
+"ing": [
+{
+"t": "Рис арборіо — 300 г"
+},
+{
+"t": "Мускатний гарбуз (butternut squash) — 1 шт (~900 г)",
+"s": 1
+},
+{
+"t": "Курка з обідового супу — ~400 г"
+},
+{
+"t": "Бульйон з супу — 900 мл (гарячий)"
+},
+{
+"t": "Цибуля — 1 шт"
+},
+{
+"t": "Пармезан — 60 г"
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Олія — 1 ст.л."
+}
+],
+"steps": [
+"Духовка 200°C. Гарбуз почистити, кубиками 2 см, з олією на деко.",
+"У форму ~22×30 см: дрібно порізана цибуля + рис + гарячий бульйон. Щільно накрити фольгою.",
+"Обидва в духовку на 35 хв (гарбуз на верхній рівень).",
+"Курку порізати шматочками.",
+"Ризото дістати, додати гарбуз, курку, пармезан і масло — енергійно перемішати 1 хв до кремовості."
+],
+"tip": "💡 Ризото без стояння біля плити — перемішування в кінці дає ту саму кремовість. Якщо густе — ложка гарячої води."
+},
+"banana_pancakes": {
+"title": "Панкейки з бананом + грецький йогурт",
+"meta": "<span class=\"badge badge-stove\">Плита<\/span> · 12 хв",
+"ing": [
+{
+"t": "Борошно — 200 г"
+},
+{
+"t": "Розпушувач — 2 ч.л."
+},
+{
+"t": "Яйця — 2 шт"
+},
+{
+"t": "Молоко — 250 мл"
+},
+{
+"t": "Банани — 2 шт"
+},
+{
+"t": "Вершкове масло — 10 г"
+},
+{
+"t": "Грецький йогурт — 250 г"
+},
+{
+"t": "Мед — дорослим"
+}
+],
+"steps": [
+"Один банан розім'яти виделкою, додати яйця і молоко, збити.",
+"Всипати борошно з розпушувачем, перемішати до однорідності (грудочки ок).",
+"Сковорідку змастити маслом, середній вогонь, по 2 ст.л. тіста.",
+"2 хв до бульбашок — перевернути — 1 хв. ~14 шт.",
+"Подати з йогуртом, другим бананом кружечками, медом (дорослим)."
+],
+"tip": "💡 Банан дає солодкість — цукор не потрібен. Малюку банан кружечками розрізати ще навпіл."
+},
+"pulled_pork_red_cabbage": {
+"title": "Pulled pork + червона капуста з яблуком + печена картопля",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span><span class=\"badge badge-stove\">Плита<\/span> · 10 хв · 3 год само",
+"ing": [
+{
+"t": "Свиняча лопатка без кістки — 1.5 кг"
+},
+{
+"t": "Паприка солодка — 2 ч.л."
+},
+{
+"t": "Цукор коричневий — 2 ст.л."
+},
+{
+"t": "Часник — 3 зубці"
+},
+{
+"t": "Червона капуста — ½ качана (~600 г)",
+"s": 1
+},
+{
+"t": "Яблука — 2 шт",
+"s": 1
+},
+{
+"t": "Цибуля — 1 шт"
+},
+{
+"t": "Яблучний оцет — 2 ст.л."
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Картопля — 800 г"
+},
+{
+"t": "Олія, сіль"
+}
+],
+"steps": [
+"Лопатку натерти сумішшю: паприка + 1 ст.л. цукру + сіль + часник. У форму, 150 мл води, щільно фольгою. Духовка 160°C, 3 год.",
+"Капусту тонко нашаткувати, яблуко натерти, цибулю дрібно. В каструлю + масло + оцет + 1 ст.л. цукру + 100 мл води. Кришка, малий вогонь 40 хв.",
+"Картоплю часточками з олією і сіллю — в духовку поруч зі свининою за 50 хв до кінця.",
+"Свинину дістати під фольгу відпочивати; картоплю ще 10 хв при 220°C для хрусту.",
+"Свинину розібрати двома виделками, полити соком з форми. ⅓ відкласти на вечерю."
+],
+"tip": "💡 Поставити о 10:00 — обід о 13:00. Червона капуста з яблуком — класичний британський зимовий гарнір."
+},
+"pork_wraps": {
+"title": "Врапи з pulled pork, огірком і йогуртовим соусом",
+"meta": "<span class=\"badge badge-micro\">Мікрохвильовка<\/span> · 5 хв",
+"ing": [
+{
+"t": "Залишок свинини — ~450 г"
+},
+{
+"t": "Тортильї великі — 6–8 шт"
+},
+{
+"t": "Огірки — 2 шт"
+},
+{
+"t": "Грецький йогурт — 150 г"
+},
+{
+"t": "Лимон — сік ¼"
+},
+{
+"t": "Залишок червоної капусти (за бажанням)"
+},
+{
+"t": "Сіль"
+}
+],
+"steps": [
+"Свинину з 2 ст.л. соку — мікрохвильовка 2 хв.",
+"Соус: йогурт + лимонний сік + сіль.",
+"Огірок соломкою.",
+"Тортилью на 10 сек у мікрохвильовку — стає еластичною.",
+"Соус, свинина, огірок, капуста — загорнути."
+],
+"tip": "💡 Чоловіку — 3 врапи. Малюку не загортати: шматочки м'яса, огірка і тортильї окремо."
+},
+"quark_bake": {
+"title": "Сирна запіканка з кварку",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span> · 5 хв · 35 хв само",
+"ing": [
+{
+"t": "Кварк (Quark) — 500 г"
+},
+{
+"t": "Яйця — 3 шт"
+},
+{
+"t": "Манна крупа — 4 ст.л."
+},
+{
+"t": "Цукор — 3 ст.л."
+},
+{
+"t": "Ванільний цукор — 1 пакетик"
+},
+{
+"t": "Вершкове масло — для форми"
+},
+{
+"t": "Грецький йогурт — для подачі"
+}
+],
+"steps": [
+"Кварк, яйця, манку, цукор і ваніль змішати віничком до однорідності.",
+"Дати постояти 10 хв (поки гріється духовка) — манка набухне.",
+"Форму ~20×20 см змастити маслом.",
+"Духовка 180°C, 35 хв — до золотистого верху.",
+"Остудити 10 хв — тоді ріжеться рівно. Подати з йогуртом."
+],
+"tip": "💡 Кварк — найближчий аналог нашого сиру в UK (Lidl, Tesco, Sainsbury's). Він вологіший, тому манка обов'язкова. ~13 г білка на 100 г."
+},
+"beef_root_stew": {
+"title": "Яловичина тушкована з бруквою, пастернаком і морквою",
+"meta": "<span class=\"badge badge-oven\">Духовка<\/span> · 10 хв · 2.5 год само",
+"ing": [
+{
+"t": "Яловичина для тушкування (diced beef / braising steak) — 800 г"
+},
+{
+"t": "Бруква (swede) — ½ шт",
+"s": 1
+},
+{
+"t": "Пастернак — 300 г",
+"s": 1
+},
+{
+"t": "Морква — 3 шт",
+"s": 1
+},
+{
+"t": "Цибуля — 2 шт"
+},
+{
+"t": "Борошно — 1 ст.л."
+},
+{
+"t": "Томатна паста — 1 ст.л."
+},
+{
+"t": "Бульйонний кубик — 1 шт"
+},
+{
+"t": "Лавровий лист, чебрець, сіль"
+},
+{
+"t": "Хліб для подачі"
+}
+],
+"steps": [
+"Духовка 160°C. М'ясо обваляти в борошні з сіллю.",
+"Овочі великими шматками (3–4 см), цибулю часточками.",
+"Все в каструлю з кришкою (або форму + щільна фольга): м'ясо, овочі, томатна паста, лавр, чебрець.",
+"Залити 600 мл гарячої води з кубиком — щоб майже покривало.",
+"Духовка 2.5 год. Посолити до смаку."
+],
+"tip": "💡 Без обсмажування — м'ясо все одно стає ніжним. Залишок ще смачніший на другий день."
+},
+"jacket_potato_tuna_corn": {
+"title": "Печена картопля (jacket potato) з тунцем і кукурудзою",
+"meta": "<span class=\"badge badge-micro\">Мікрохвильовка<\/span><span class=\"badge badge-oven\">Духовка<\/span> · 5 хв · 22 хв само",
+"ing": [
+{
+"t": "Картопля для запікання — 4 великі"
+},
+{
+"t": "Тунець у власному соку — 2 банки"
+},
+{
+"t": "Кукурудза консервована — 1 банка"
+},
+{
+"t": "Грецький йогурт — 3 ст.л."
+},
+{
+"t": "Чеддер — 60 г (натерти)"
+},
+{
+"t": "Вершкове масло — 20 г"
+},
+{
+"t": "Сіль, перець"
+}
+],
+"steps": [
+"Картоплю наколоти виделкою, мікрохвильовка 12–14 хв (до м'якості).",
+"Духовка 220°C, картоплю прямо на решітку — 10 хв для хрусткої шкірки.",
+"Тунець зцідити, змішати з кукурудзою, йогуртом, перцем.",
+"Картоплю розрізати хрестом, масло.",
+"Начинку зверху, тертий чеддер."
+],
+"tip": "💡 Jacket potato — британська вечеря №1. Малюку картоплю без шкірки, розім'яти з начинкою."
+}
 };
 
 function openRecipe(id){
-var r=R[id]; if(!r)return;
+var r=R[id]; if(!r) return;
 document.getElementById('modalTitle').textContent=r.title;
 document.getElementById('modalMeta').innerHTML=r.meta;
 var h='<div class="rec-section-title">Інгредієнти</div><div class="rec-ing-list">';
-r.ing.forEach(function(i){ h+='<span class="rec-ing'+(i.s?' seasonal':'')+'">'+( i.s?'🌿 ':'')+i.t+'</span>'; });
+r.ing.forEach(function(i){ h+='<span class="rec-ing'+(i.s?' seasonal':'')+'">'+(i.s?'🌿 ':'')+i.t+'</span>'; });
 h+='</div><div class="rec-section-title">Приготування</div>';
 r.steps.forEach(function(s,n){ h+='<div class="rec-step"><span class="step-num">'+(n+1)+'</span>'+s+'</div>'; });
 if(r.tip) h+='<div class="tip-box">'+r.tip+'</div>';
@@ -488,7 +1214,7 @@ b.classList.toggle('open'); c.classList.toggle('open');
 
 // ════ GOOGLE SHEETS SYNC ════════════════════════════
 var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxDAfxRjperXg4F1NReKezxZa3NqKqx0bpb36-DZPd4j_h-vo0PJ9E8s4KHrY9QVy8/exec";
-var WEEK_ID = "week_19may_24may";
+var WEEK_ID = "week_7dec_13dec";
 
 function setStatus(msg, state) {
 var dot = document.getElementById('syncDot');
